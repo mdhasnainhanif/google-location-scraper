@@ -1,0 +1,40 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,FL,Florida,Baker County,County,12003,"pharmacies in Baker County, FL",1
+2,FL,Florida,Bradford County,County,12007,"pharmacies in Bradford County, FL",1
+3,FL,Florida,Calhoun County,County,12013,"pharmacies in Calhoun County, FL",1
+4,FL,Florida,Clay County,County,12019,"pharmacies in Clay County, FL",1
+5,FL,Florida,Columbia County,County,12023,"pharmacies in Columbia County, FL",1
+6,FL,Florida,DeSoto County,County,12027,"pharmacies in DeSoto County, FL",1
+7,FL,Florida,Dixie County,County,12029,"pharmacies in Dixie County, FL",1
+8,FL,Florida,Flagler County,County,12035,"pharmacies in Flagler County, FL",1
+9,FL,Florida,Franklin County,County,12037,"pharmacies in Franklin County, FL",1
+10,FL,Florida,Gadsden County,County,12039,"pharmacies in Gadsden County, FL",1
+11,FL,Florida,Gilchrist County,County,12041,"pharmacies in Gilchrist County, FL",1
+12,FL,Florida,Glades County,County,12043,"pharmacies in Glades County, FL",1
+13,FL,Florida,Gulf County,County,12045,"pharmacies in Gulf County, FL",1
+14,FL,Florida,Hamilton County,County,12047,"pharmacies in Hamilton County, FL",1
+15,FL,Florida,Hardee County,County,12049,"pharmacies in Hardee County, FL",1
+16,FL,Florida,Hendry County,County,12051,"pharmacies in Hendry County, FL",1
+17,FL,Florida,Hernando County,County,12053,"pharmacies in Hernando County, FL",1
+18,FL,Florida,Highlands County,County,12055,"pharmacies in Highlands County, FL",1
+19,FL,Florida,Holmes County,County,12059,"pharmacies in Holmes County, FL",1
+20,FL,Florida,Indian River County,County,12061,"pharmacies in Indian River County, FL",1
+21,FL,Florida,Jefferson County,County,12065,"pharmacies in Jefferson County, FL",1
+22,FL,Florida,Lafayette County,County,12067,"pharmacies in Lafayette County, FL",1
+23,FL,Florida,Leon County,County,12073,"pharmacies in Leon County, FL",1
+24,FL,Florida,Levy County,County,12075,"pharmacies in Levy County, FL",1
+25,FL,Florida,Liberty County,County,12077,"pharmacies in Liberty County, FL",1
+26,FL,Florida,Madison County,County,12079,"pharmacies in Madison County, FL",1
+27,FL,Florida,Martin County,County,12085,"pharmacies in Martin County, FL",1
+28,FL,Florida,Monroe County,County,12087,"pharmacies in Monroe County, FL",1
+29,FL,Florida,Nassau County,County,12089,"pharmacies in Nassau County, FL",1
+30,FL,Florida,Okeechobee County,County,12093,"pharmacies in Okeechobee County, FL",1
+31,FL,Florida,Santa Rosa County,County,12113,"pharmacies in Santa Rosa County, FL",1
+32,FL,Florida,St. Johns County,County,12109,"pharmacies in St. Johns County, FL",1
+33,FL,Florida,Sumter County,County,12119,"pharmacies in Sumter County, FL",1
+34,FL,Florida,Suwannee County,County,12121,"pharmacies in Suwannee County, FL",1
+35,FL,Florida,Taylor County,County,12123,"pharmacies in Taylor County, FL",1
+36,FL,Florida,Union County,County,12125,"pharmacies in Union County, FL",1
+37,FL,Florida,Wakulla County,County,12129,"pharmacies in Wakulla County, FL",1
+38,FL,Florida,Walton County,County,12131,"pharmacies in Walton County, FL",1
+39,FL,Florida,Washington County,County,12133,"pharmacies in Washington County, FL",1

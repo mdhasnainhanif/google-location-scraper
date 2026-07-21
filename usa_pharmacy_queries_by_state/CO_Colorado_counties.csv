@@ -1,0 +1,53 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,CO,Colorado,Alamosa County,County,8003,"pharmacies in Alamosa County, CO",1
+2,CO,Colorado,Archuleta County,County,8007,"pharmacies in Archuleta County, CO",1
+3,CO,Colorado,Baca County,County,8009,"pharmacies in Baca County, CO",1
+4,CO,Colorado,Bent County,County,8011,"pharmacies in Bent County, CO",1
+5,CO,Colorado,Broomfield County,County,8014,"pharmacies in Broomfield County, CO",1
+6,CO,Colorado,Chaffee County,County,8015,"pharmacies in Chaffee County, CO",1
+7,CO,Colorado,Cheyenne County,County,8017,"pharmacies in Cheyenne County, CO",1
+8,CO,Colorado,Clear Creek County,County,8019,"pharmacies in Clear Creek County, CO",1
+9,CO,Colorado,Conejos County,County,8021,"pharmacies in Conejos County, CO",1
+10,CO,Colorado,Costilla County,County,8023,"pharmacies in Costilla County, CO",1
+11,CO,Colorado,Crowley County,County,8025,"pharmacies in Crowley County, CO",1
+12,CO,Colorado,Custer County,County,8027,"pharmacies in Custer County, CO",1
+13,CO,Colorado,Delta County,County,8029,"pharmacies in Delta County, CO",1
+14,CO,Colorado,Dolores County,County,8033,"pharmacies in Dolores County, CO",1
+15,CO,Colorado,Elbert County,County,8039,"pharmacies in Elbert County, CO",1
+16,CO,Colorado,Fremont County,County,8043,"pharmacies in Fremont County, CO",1
+17,CO,Colorado,Garfield County,County,8045,"pharmacies in Garfield County, CO",1
+18,CO,Colorado,Gilpin County,County,8047,"pharmacies in Gilpin County, CO",1
+19,CO,Colorado,Grand County,County,8049,"pharmacies in Grand County, CO",1
+20,CO,Colorado,Gunnison County,County,8051,"pharmacies in Gunnison County, CO",1
+21,CO,Colorado,Hinsdale County,County,8053,"pharmacies in Hinsdale County, CO",1
+22,CO,Colorado,Huerfano County,County,8055,"pharmacies in Huerfano County, CO",1
+23,CO,Colorado,Jackson County,County,8057,"pharmacies in Jackson County, CO",1
+24,CO,Colorado,Kiowa County,County,8061,"pharmacies in Kiowa County, CO",1
+25,CO,Colorado,Kit Carson County,County,8063,"pharmacies in Kit Carson County, CO",1
+26,CO,Colorado,La Plata County,County,8067,"pharmacies in La Plata County, CO",1
+27,CO,Colorado,Lake County,County,8065,"pharmacies in Lake County, CO",1
+28,CO,Colorado,Las Animas County,County,8071,"pharmacies in Las Animas County, CO",1
+29,CO,Colorado,Lincoln County,County,8073,"pharmacies in Lincoln County, CO",1
+30,CO,Colorado,Logan County,County,8075,"pharmacies in Logan County, CO",1
+31,CO,Colorado,Mineral County,County,8079,"pharmacies in Mineral County, CO",1
+32,CO,Colorado,Moffat County,County,8081,"pharmacies in Moffat County, CO",1
+33,CO,Colorado,Montezuma County,County,8083,"pharmacies in Montezuma County, CO",1
+34,CO,Colorado,Montrose County,County,8085,"pharmacies in Montrose County, CO",1
+35,CO,Colorado,Morgan County,County,8087,"pharmacies in Morgan County, CO",1
+36,CO,Colorado,Otero County,County,8089,"pharmacies in Otero County, CO",1
+37,CO,Colorado,Ouray County,County,8091,"pharmacies in Ouray County, CO",1
+38,CO,Colorado,Park County,County,8093,"pharmacies in Park County, CO",1
+39,CO,Colorado,Phillips County,County,8095,"pharmacies in Phillips County, CO",1
+40,CO,Colorado,Pitkin County,County,8097,"pharmacies in Pitkin County, CO",1
+41,CO,Colorado,Prowers County,County,8099,"pharmacies in Prowers County, CO",1
+42,CO,Colorado,Rio Blanco County,County,8103,"pharmacies in Rio Blanco County, CO",1
+43,CO,Colorado,Rio Grande County,County,8105,"pharmacies in Rio Grande County, CO",1
+44,CO,Colorado,Routt County,County,8107,"pharmacies in Routt County, CO",1
+45,CO,Colorado,Saguache County,County,8109,"pharmacies in Saguache County, CO",1
+46,CO,Colorado,San Juan County,County,8111,"pharmacies in San Juan County, CO",1
+47,CO,Colorado,San Miguel County,County,8113,"pharmacies in San Miguel County, CO",1
+48,CO,Colorado,Sedgwick County,County,8115,"pharmacies in Sedgwick County, CO",1
+49,CO,Colorado,Summit County,County,8117,"pharmacies in Summit County, CO",1
+50,CO,Colorado,Teller County,County,8119,"pharmacies in Teller County, CO",1
+51,CO,Colorado,Washington County,County,8121,"pharmacies in Washington County, CO",1
+52,CO,Colorado,Yuma County,County,8125,"pharmacies in Yuma County, CO",1

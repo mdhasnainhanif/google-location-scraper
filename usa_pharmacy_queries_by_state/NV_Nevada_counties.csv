@@ -1,0 +1,15 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,NV,Nevada,Carson City,Independent City,32510,"pharmacies in Carson City, NV",1
+2,NV,Nevada,Churchill County,County,32001,"pharmacies in Churchill County, NV",1
+3,NV,Nevada,Douglas County,County,32005,"pharmacies in Douglas County, NV",1
+4,NV,Nevada,Esmeralda County,County,32009,"pharmacies in Esmeralda County, NV",1
+5,NV,Nevada,Eureka County,County,32011,"pharmacies in Eureka County, NV",1
+6,NV,Nevada,Humboldt County,County,32013,"pharmacies in Humboldt County, NV",1
+7,NV,Nevada,Lander County,County,32015,"pharmacies in Lander County, NV",1
+8,NV,Nevada,Lincoln County,County,32017,"pharmacies in Lincoln County, NV",1
+9,NV,Nevada,Lyon County,County,32019,"pharmacies in Lyon County, NV",1
+10,NV,Nevada,Mineral County,County,32021,"pharmacies in Mineral County, NV",1
+11,NV,Nevada,Nye County,County,32023,"pharmacies in Nye County, NV",1
+12,NV,Nevada,Pershing County,County,32027,"pharmacies in Pershing County, NV",1
+13,NV,Nevada,Storey County,County,32029,"pharmacies in Storey County, NV",1
+14,NV,Nevada,White Pine County,County,32033,"pharmacies in White Pine County, NV",1

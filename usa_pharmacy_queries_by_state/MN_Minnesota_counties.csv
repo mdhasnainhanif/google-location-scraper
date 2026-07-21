@@ -1,0 +1,68 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,MN,Minnesota,Aitkin County,County,27001,"pharmacies in Aitkin County, MN",1
+2,MN,Minnesota,Becker County,County,27005,"pharmacies in Becker County, MN",1
+3,MN,Minnesota,Benton County,County,27009,"pharmacies in Benton County, MN",1
+4,MN,Minnesota,Big Stone County,County,27011,"pharmacies in Big Stone County, MN",1
+5,MN,Minnesota,Blue Earth County,County,27013,"pharmacies in Blue Earth County, MN",1
+6,MN,Minnesota,Brown County,County,27015,"pharmacies in Brown County, MN",1
+7,MN,Minnesota,Carlton County,County,27017,"pharmacies in Carlton County, MN",1
+8,MN,Minnesota,Cass County,County,27021,"pharmacies in Cass County, MN",1
+9,MN,Minnesota,Chippewa County,County,27023,"pharmacies in Chippewa County, MN",1
+10,MN,Minnesota,Chisago County,County,27025,"pharmacies in Chisago County, MN",1
+11,MN,Minnesota,Clearwater County,County,27029,"pharmacies in Clearwater County, MN",1
+12,MN,Minnesota,Cook County,County,27031,"pharmacies in Cook County, MN",1
+13,MN,Minnesota,Cottonwood County,County,27033,"pharmacies in Cottonwood County, MN",1
+14,MN,Minnesota,Dodge County,County,27039,"pharmacies in Dodge County, MN",1
+15,MN,Minnesota,Douglas County,County,27041,"pharmacies in Douglas County, MN",1
+16,MN,Minnesota,Faribault County,County,27043,"pharmacies in Faribault County, MN",1
+17,MN,Minnesota,Goodhue County,County,27049,"pharmacies in Goodhue County, MN",1
+18,MN,Minnesota,Grant County,County,27051,"pharmacies in Grant County, MN",1
+19,MN,Minnesota,Houston County,County,27055,"pharmacies in Houston County, MN",1
+20,MN,Minnesota,Hubbard County,County,27057,"pharmacies in Hubbard County, MN",1
+21,MN,Minnesota,Isanti County,County,27059,"pharmacies in Isanti County, MN",1
+22,MN,Minnesota,Jackson County,County,27063,"pharmacies in Jackson County, MN",1
+23,MN,Minnesota,Kanabec County,County,27065,"pharmacies in Kanabec County, MN",1
+24,MN,Minnesota,Kittson County,County,27069,"pharmacies in Kittson County, MN",1
+25,MN,Minnesota,Koochiching County,County,27071,"pharmacies in Koochiching County, MN",1
+26,MN,Minnesota,Lac qui Parle County,County,27073,"pharmacies in Lac qui Parle County, MN",1
+27,MN,Minnesota,Lake County,County,27075,"pharmacies in Lake County, MN",1
+28,MN,Minnesota,Lake of the Woods County,County,27077,"pharmacies in Lake of the Woods County, MN",1
+29,MN,Minnesota,Le Sueur County,County,27079,"pharmacies in Le Sueur County, MN",1
+30,MN,Minnesota,Lincoln County,County,27081,"pharmacies in Lincoln County, MN",1
+31,MN,Minnesota,Lyon County,County,27083,"pharmacies in Lyon County, MN",1
+32,MN,Minnesota,Mahnomen County,County,27087,"pharmacies in Mahnomen County, MN",1
+33,MN,Minnesota,Marshall County,County,27089,"pharmacies in Marshall County, MN",1
+34,MN,Minnesota,Martin County,County,27091,"pharmacies in Martin County, MN",1
+35,MN,Minnesota,McLeod County,County,27085,"pharmacies in McLeod County, MN",1
+36,MN,Minnesota,Meeker County,County,27093,"pharmacies in Meeker County, MN",1
+37,MN,Minnesota,Mille Lacs County,County,27095,"pharmacies in Mille Lacs County, MN",1
+38,MN,Minnesota,Morrison County,County,27097,"pharmacies in Morrison County, MN",1
+39,MN,Minnesota,Murray County,County,27101,"pharmacies in Murray County, MN",1
+40,MN,Minnesota,Nicollet County,County,27103,"pharmacies in Nicollet County, MN",1
+41,MN,Minnesota,Nobles County,County,27105,"pharmacies in Nobles County, MN",1
+42,MN,Minnesota,Norman County,County,27107,"pharmacies in Norman County, MN",1
+43,MN,Minnesota,Olmsted County,County,27109,"pharmacies in Olmsted County, MN",1
+44,MN,Minnesota,Pennington County,County,27113,"pharmacies in Pennington County, MN",1
+45,MN,Minnesota,Pine County,County,27115,"pharmacies in Pine County, MN",1
+46,MN,Minnesota,Pipestone County,County,27117,"pharmacies in Pipestone County, MN",1
+47,MN,Minnesota,Pope County,County,27121,"pharmacies in Pope County, MN",1
+48,MN,Minnesota,Red Lake County,County,27125,"pharmacies in Red Lake County, MN",1
+49,MN,Minnesota,Renville County,County,27129,"pharmacies in Renville County, MN",1
+50,MN,Minnesota,Rice County,County,27131,"pharmacies in Rice County, MN",1
+51,MN,Minnesota,Rock County,County,27133,"pharmacies in Rock County, MN",1
+52,MN,Minnesota,Roseau County,County,27135,"pharmacies in Roseau County, MN",1
+53,MN,Minnesota,Scott County,County,27139,"pharmacies in Scott County, MN",1
+54,MN,Minnesota,Sherburne County,County,27141,"pharmacies in Sherburne County, MN",1
+55,MN,Minnesota,Sibley County,County,27143,"pharmacies in Sibley County, MN",1
+56,MN,Minnesota,Steele County,County,27147,"pharmacies in Steele County, MN",1
+57,MN,Minnesota,Stevens County,County,27149,"pharmacies in Stevens County, MN",1
+58,MN,Minnesota,Swift County,County,27151,"pharmacies in Swift County, MN",1
+59,MN,Minnesota,Todd County,County,27153,"pharmacies in Todd County, MN",1
+60,MN,Minnesota,Traverse County,County,27155,"pharmacies in Traverse County, MN",1
+61,MN,Minnesota,Wabasha County,County,27157,"pharmacies in Wabasha County, MN",1
+62,MN,Minnesota,Wadena County,County,27159,"pharmacies in Wadena County, MN",1
+63,MN,Minnesota,Waseca County,County,27161,"pharmacies in Waseca County, MN",1
+64,MN,Minnesota,Watonwan County,County,27165,"pharmacies in Watonwan County, MN",1
+65,MN,Minnesota,Wilkin County,County,27167,"pharmacies in Wilkin County, MN",1
+66,MN,Minnesota,Winona County,County,27169,"pharmacies in Winona County, MN",1
+67,MN,Minnesota,Yellow Medicine County,County,27173,"pharmacies in Yellow Medicine County, MN",1

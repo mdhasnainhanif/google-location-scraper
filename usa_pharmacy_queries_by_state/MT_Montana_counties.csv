@@ -1,0 +1,53 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,MT,Montana,Beaverhead County,County,30001,"pharmacies in Beaverhead County, MT",1
+2,MT,Montana,Big Horn County,County,30003,"pharmacies in Big Horn County, MT",1
+3,MT,Montana,Blaine County,County,30005,"pharmacies in Blaine County, MT",1
+4,MT,Montana,Broadwater County,County,30007,"pharmacies in Broadwater County, MT",1
+5,MT,Montana,Carbon County,County,30009,"pharmacies in Carbon County, MT",1
+6,MT,Montana,Carter County,County,30011,"pharmacies in Carter County, MT",1
+7,MT,Montana,Chouteau County,County,30015,"pharmacies in Chouteau County, MT",1
+8,MT,Montana,Custer County,County,30017,"pharmacies in Custer County, MT",1
+9,MT,Montana,Daniels County,County,30019,"pharmacies in Daniels County, MT",1
+10,MT,Montana,Dawson County,County,30021,"pharmacies in Dawson County, MT",1
+11,MT,Montana,Deer Lodge County,County,30023,"pharmacies in Deer Lodge County, MT",1
+12,MT,Montana,Fallon County,County,30025,"pharmacies in Fallon County, MT",1
+13,MT,Montana,Fergus County,County,30027,"pharmacies in Fergus County, MT",1
+14,MT,Montana,Gallatin County,County,30031,"pharmacies in Gallatin County, MT",1
+15,MT,Montana,Garfield County,County,30033,"pharmacies in Garfield County, MT",1
+16,MT,Montana,Glacier County,County,30035,"pharmacies in Glacier County, MT",1
+17,MT,Montana,Golden Valley County,County,30037,"pharmacies in Golden Valley County, MT",1
+18,MT,Montana,Granite County,County,30039,"pharmacies in Granite County, MT",1
+19,MT,Montana,Hill County,County,30041,"pharmacies in Hill County, MT",1
+20,MT,Montana,Jefferson County,County,30043,"pharmacies in Jefferson County, MT",1
+21,MT,Montana,Judith Basin County,County,30045,"pharmacies in Judith Basin County, MT",1
+22,MT,Montana,Lake County,County,30047,"pharmacies in Lake County, MT",1
+23,MT,Montana,Lewis and Clark County,County,30049,"pharmacies in Lewis and Clark County, MT",1
+24,MT,Montana,Liberty County,County,30051,"pharmacies in Liberty County, MT",1
+25,MT,Montana,Lincoln County,County,30053,"pharmacies in Lincoln County, MT",1
+26,MT,Montana,Madison County,County,30057,"pharmacies in Madison County, MT",1
+27,MT,Montana,McCone County,County,30055,"pharmacies in McCone County, MT",1
+28,MT,Montana,Meagher County,County,30059,"pharmacies in Meagher County, MT",1
+29,MT,Montana,Mineral County,County,30061,"pharmacies in Mineral County, MT",1
+30,MT,Montana,Musselshell County,County,30065,"pharmacies in Musselshell County, MT",1
+31,MT,Montana,Park County,County,30067,"pharmacies in Park County, MT",1
+32,MT,Montana,Petroleum County,County,30069,"pharmacies in Petroleum County, MT",1
+33,MT,Montana,Phillips County,County,30071,"pharmacies in Phillips County, MT",1
+34,MT,Montana,Pondera County,County,30073,"pharmacies in Pondera County, MT",1
+35,MT,Montana,Powder River County,County,30075,"pharmacies in Powder River County, MT",1
+36,MT,Montana,Powell County,County,30077,"pharmacies in Powell County, MT",1
+37,MT,Montana,Prairie County,County,30079,"pharmacies in Prairie County, MT",1
+38,MT,Montana,Ravalli County,County,30081,"pharmacies in Ravalli County, MT",1
+39,MT,Montana,Richland County,County,30083,"pharmacies in Richland County, MT",1
+40,MT,Montana,Roosevelt County,County,30085,"pharmacies in Roosevelt County, MT",1
+41,MT,Montana,Rosebud County,County,30087,"pharmacies in Rosebud County, MT",1
+42,MT,Montana,Sanders County,County,30089,"pharmacies in Sanders County, MT",1
+43,MT,Montana,Sheridan County,County,30091,"pharmacies in Sheridan County, MT",1
+44,MT,Montana,Silver Bow County,County,30093,"pharmacies in Silver Bow County, MT",1
+45,MT,Montana,Stillwater County,County,30095,"pharmacies in Stillwater County, MT",1
+46,MT,Montana,Sweet Grass County,County,30097,"pharmacies in Sweet Grass County, MT",1
+47,MT,Montana,Teton County,County,30099,"pharmacies in Teton County, MT",1
+48,MT,Montana,Toole County,County,30101,"pharmacies in Toole County, MT",1
+49,MT,Montana,Treasure County,County,30103,"pharmacies in Treasure County, MT",1
+50,MT,Montana,Valley County,County,30105,"pharmacies in Valley County, MT",1
+51,MT,Montana,Wheatland County,County,30107,"pharmacies in Wheatland County, MT",1
+52,MT,Montana,Wibaux County,County,30109,"pharmacies in Wibaux County, MT",1

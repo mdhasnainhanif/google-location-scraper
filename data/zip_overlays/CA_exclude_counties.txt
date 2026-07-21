@@ -1,0 +1,42 @@
+Alameda County
+Butte County
+Calaveras County
+Contra Costa County
+El Dorado County
+Fresno County
+Humboldt County
+Imperial County
+Kern County
+Lake County
+Lassen County
+Los Angeles County
+Marin County
+Mendocino County
+Merced County
+Monterey County
+Orange County
+Placer County
+Plumas County
+Riverside County
+Sacramento County
+San Bernardino County
+San Diego County
+San Francisco County
+San Joaquin County
+San Luis Obispo County
+San Mateo County
+Santa Barbara County
+Santa Clara County
+Santa Cruz County
+Shasta County
+Siskiyou County
+Solano County
+Sonoma County
+Stanislaus County
+Tehama County
+Trinity County
+Tulare County
+Tuolumne County
+Ventura County
+Yolo County
+Yuba County

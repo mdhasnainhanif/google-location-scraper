@@ -1,0 +1,56 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,MI,Michigan,Alcona County,County,26001,"pharmacies in Alcona County, MI",1
+2,MI,Michigan,Alger County,County,26003,"pharmacies in Alger County, MI",1
+3,MI,Michigan,Alpena County,County,26007,"pharmacies in Alpena County, MI",1
+4,MI,Michigan,Antrim County,County,26009,"pharmacies in Antrim County, MI",1
+5,MI,Michigan,Arenac County,County,26011,"pharmacies in Arenac County, MI",1
+6,MI,Michigan,Baraga County,County,26013,"pharmacies in Baraga County, MI",1
+7,MI,Michigan,Barry County,County,26015,"pharmacies in Barry County, MI",1
+8,MI,Michigan,Bay County,County,26017,"pharmacies in Bay County, MI",1
+9,MI,Michigan,Benzie County,County,26019,"pharmacies in Benzie County, MI",1
+10,MI,Michigan,Branch County,County,26023,"pharmacies in Branch County, MI",1
+11,MI,Michigan,Cass County,County,26027,"pharmacies in Cass County, MI",1
+12,MI,Michigan,Charlevoix County,County,26029,"pharmacies in Charlevoix County, MI",1
+13,MI,Michigan,Cheboygan County,County,26031,"pharmacies in Cheboygan County, MI",1
+14,MI,Michigan,Clare County,County,26035,"pharmacies in Clare County, MI",1
+15,MI,Michigan,Clinton County,County,26037,"pharmacies in Clinton County, MI",1
+16,MI,Michigan,Crawford County,County,26039,"pharmacies in Crawford County, MI",1
+17,MI,Michigan,Delta County,County,26041,"pharmacies in Delta County, MI",1
+18,MI,Michigan,Dickinson County,County,26043,"pharmacies in Dickinson County, MI",1
+19,MI,Michigan,Eaton County,County,26045,"pharmacies in Eaton County, MI",1
+20,MI,Michigan,Emmet County,County,26047,"pharmacies in Emmet County, MI",1
+21,MI,Michigan,Gladwin County,County,26051,"pharmacies in Gladwin County, MI",1
+22,MI,Michigan,Gogebic County,County,26053,"pharmacies in Gogebic County, MI",1
+23,MI,Michigan,Grand Traverse County,County,26055,"pharmacies in Grand Traverse County, MI",1
+24,MI,Michigan,Ionia County,County,26067,"pharmacies in Ionia County, MI",1
+25,MI,Michigan,Iosco County,County,26069,"pharmacies in Iosco County, MI",1
+26,MI,Michigan,Iron County,County,26071,"pharmacies in Iron County, MI",1
+27,MI,Michigan,Isabella County,County,26073,"pharmacies in Isabella County, MI",1
+28,MI,Michigan,Kalkaska County,County,26079,"pharmacies in Kalkaska County, MI",1
+29,MI,Michigan,Keweenaw County,County,26083,"pharmacies in Keweenaw County, MI",1
+30,MI,Michigan,Lake County,County,26085,"pharmacies in Lake County, MI",1
+31,MI,Michigan,Lapeer County,County,26087,"pharmacies in Lapeer County, MI",1
+32,MI,Michigan,Leelanau County,County,26089,"pharmacies in Leelanau County, MI",1
+33,MI,Michigan,Livingston County,County,26093,"pharmacies in Livingston County, MI",1
+34,MI,Michigan,Luce County,County,26095,"pharmacies in Luce County, MI",1
+35,MI,Michigan,Mackinac County,County,26097,"pharmacies in Mackinac County, MI",1
+36,MI,Michigan,Manistee County,County,26101,"pharmacies in Manistee County, MI",1
+37,MI,Michigan,Marquette County,County,26103,"pharmacies in Marquette County, MI",1
+38,MI,Michigan,Mason County,County,26105,"pharmacies in Mason County, MI",1
+39,MI,Michigan,Mecosta County,County,26107,"pharmacies in Mecosta County, MI",1
+40,MI,Michigan,Midland County,County,26111,"pharmacies in Midland County, MI",1
+41,MI,Michigan,Missaukee County,County,26113,"pharmacies in Missaukee County, MI",1
+42,MI,Michigan,Montmorency County,County,26119,"pharmacies in Montmorency County, MI",1
+43,MI,Michigan,Newaygo County,County,26123,"pharmacies in Newaygo County, MI",1
+44,MI,Michigan,Oceana County,County,26127,"pharmacies in Oceana County, MI",1
+45,MI,Michigan,Ogemaw County,County,26129,"pharmacies in Ogemaw County, MI",1
+46,MI,Michigan,Ontonagon County,County,26131,"pharmacies in Ontonagon County, MI",1
+47,MI,Michigan,Osceola County,County,26133,"pharmacies in Osceola County, MI",1
+48,MI,Michigan,Oscoda County,County,26135,"pharmacies in Oscoda County, MI",1
+49,MI,Michigan,Otsego County,County,26137,"pharmacies in Otsego County, MI",1
+50,MI,Michigan,Presque Isle County,County,26141,"pharmacies in Presque Isle County, MI",1
+51,MI,Michigan,Roscommon County,County,26143,"pharmacies in Roscommon County, MI",1
+52,MI,Michigan,Schoolcraft County,County,26153,"pharmacies in Schoolcraft County, MI",1
+53,MI,Michigan,Shiawassee County,County,26155,"pharmacies in Shiawassee County, MI",1
+54,MI,Michigan,St. Joseph County,County,26149,"pharmacies in St. Joseph County, MI",1
+55,MI,Michigan,Wexford County,County,26165,"pharmacies in Wexford County, MI",1

@@ -17,7 +17,7 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/gorilla/websocket v1.5.3
 	github.com/gosom/go-leadsdb v0.0.0-20251228094956-ed313efc171f
-	github.com/gosom/scrapemate v1.2.1
+	github.com/gosom/scrapemate v1.2.1 // patched via replace below (playwright fix)
 	github.com/hetznercloud/hcloud-go/v2 v2.36.0
 	github.com/jackc/pgx/v5 v5.9.2
 	github.com/mattn/go-runewidth v0.0.16
@@ -317,3 +317,8 @@ tool (
 	github.com/golangci/golangci-lint/cmd/golangci-lint
 	golang.org/x/vuln/cmd/govulncheck
 )
+
+// Temporary workaround for Playwright driver 404 / version mismatch
+// (gosom/google-maps-scraper#302, gosom/scrapemate#25). Remove once
+// scrapemate releases a version with the mxschmitt playwright-go switch.
+replace github.com/gosom/scrapemate => github.com/santiagovittor/scrapemate d42afe0458d3704157383b7b2dd4b773799ba202

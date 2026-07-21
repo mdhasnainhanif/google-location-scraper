@@ -1,0 +1,39 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,ID,Idaho,Adams County,County,16003,"pharmacies in Adams County, ID",1
+2,ID,Idaho,Bannock County,County,16005,"pharmacies in Bannock County, ID",1
+3,ID,Idaho,Bear Lake County,County,16007,"pharmacies in Bear Lake County, ID",1
+4,ID,Idaho,Benewah County,County,16009,"pharmacies in Benewah County, ID",1
+5,ID,Idaho,Bingham County,County,16011,"pharmacies in Bingham County, ID",1
+6,ID,Idaho,Blaine County,County,16013,"pharmacies in Blaine County, ID",1
+7,ID,Idaho,Boise County,County,16015,"pharmacies in Boise County, ID",1
+8,ID,Idaho,Bonneville County,County,16019,"pharmacies in Bonneville County, ID",1
+9,ID,Idaho,Boundary County,County,16021,"pharmacies in Boundary County, ID",1
+10,ID,Idaho,Butte County,County,16023,"pharmacies in Butte County, ID",1
+11,ID,Idaho,Camas County,County,16025,"pharmacies in Camas County, ID",1
+12,ID,Idaho,Canyon County,County,16027,"pharmacies in Canyon County, ID",1
+13,ID,Idaho,Caribou County,County,16029,"pharmacies in Caribou County, ID",1
+14,ID,Idaho,Cassia County,County,16031,"pharmacies in Cassia County, ID",1
+15,ID,Idaho,Clark County,County,16033,"pharmacies in Clark County, ID",1
+16,ID,Idaho,Clearwater County,County,16035,"pharmacies in Clearwater County, ID",1
+17,ID,Idaho,Custer County,County,16037,"pharmacies in Custer County, ID",1
+18,ID,Idaho,Elmore County,County,16039,"pharmacies in Elmore County, ID",1
+19,ID,Idaho,Franklin County,County,16041,"pharmacies in Franklin County, ID",1
+20,ID,Idaho,Fremont County,County,16043,"pharmacies in Fremont County, ID",1
+21,ID,Idaho,Gem County,County,16045,"pharmacies in Gem County, ID",1
+22,ID,Idaho,Gooding County,County,16047,"pharmacies in Gooding County, ID",1
+23,ID,Idaho,Jefferson County,County,16051,"pharmacies in Jefferson County, ID",1
+24,ID,Idaho,Jerome County,County,16053,"pharmacies in Jerome County, ID",1
+25,ID,Idaho,Lemhi County,County,16059,"pharmacies in Lemhi County, ID",1
+26,ID,Idaho,Lewis County,County,16061,"pharmacies in Lewis County, ID",1
+27,ID,Idaho,Lincoln County,County,16063,"pharmacies in Lincoln County, ID",1
+28,ID,Idaho,Madison County,County,16065,"pharmacies in Madison County, ID",1
+29,ID,Idaho,Minidoka County,County,16067,"pharmacies in Minidoka County, ID",1
+30,ID,Idaho,Nez Perce County,County,16069,"pharmacies in Nez Perce County, ID",1
+31,ID,Idaho,Oneida County,County,16071,"pharmacies in Oneida County, ID",1
+32,ID,Idaho,Owyhee County,County,16073,"pharmacies in Owyhee County, ID",1
+33,ID,Idaho,Payette County,County,16075,"pharmacies in Payette County, ID",1
+34,ID,Idaho,Power County,County,16077,"pharmacies in Power County, ID",1
+35,ID,Idaho,Teton County,County,16081,"pharmacies in Teton County, ID",1
+36,ID,Idaho,Twin Falls County,County,16083,"pharmacies in Twin Falls County, ID",1
+37,ID,Idaho,Valley County,County,16085,"pharmacies in Valley County, ID",1
+38,ID,Idaho,Washington County,County,16087,"pharmacies in Washington County, ID",1

@@ -1,0 +1,17 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,CA,California,Alpine County,County,6003,"pharmacies in Alpine County, CA",1
+2,CA,California,Amador County,County,6005,"pharmacies in Amador County, CA",1
+3,CA,California,Colusa County,County,6011,"pharmacies in Colusa County, CA",1
+4,CA,California,Del Norte County,County,6015,"pharmacies in Del Norte County, CA",1
+5,CA,California,Glenn County,County,6021,"pharmacies in Glenn County, CA",1
+6,CA,California,Inyo County,County,6027,"pharmacies in Inyo County, CA",1
+7,CA,California,Kings County,County,6031,"pharmacies in Kings County, CA",1
+8,CA,California,Madera County,County,6039,"pharmacies in Madera County, CA",1
+9,CA,California,Mariposa County,County,6043,"pharmacies in Mariposa County, CA",1
+10,CA,California,Modoc County,County,6049,"pharmacies in Modoc County, CA",1
+11,CA,California,Mono County,County,6051,"pharmacies in Mono County, CA",1
+12,CA,California,Napa County,County,6055,"pharmacies in Napa County, CA",1
+13,CA,California,Nevada County,County,6057,"pharmacies in Nevada County, CA",1
+14,CA,California,San Benito County,County,6069,"pharmacies in San Benito County, CA",1
+15,CA,California,Sierra County,County,6091,"pharmacies in Sierra County, CA",1
+16,CA,California,Sutter County,County,6101,"pharmacies in Sutter County, CA",1

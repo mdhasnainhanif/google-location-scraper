@@ -1,0 +1,49 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,WI,Wisconsin,Adams County,County,55001,"pharmacies in Adams County, WI",1
+2,WI,Wisconsin,Ashland County,County,55003,"pharmacies in Ashland County, WI",1
+3,WI,Wisconsin,Bayfield County,County,55007,"pharmacies in Bayfield County, WI",1
+4,WI,Wisconsin,Buffalo County,County,55011,"pharmacies in Buffalo County, WI",1
+5,WI,Wisconsin,Burnett County,County,55013,"pharmacies in Burnett County, WI",1
+6,WI,Wisconsin,Calumet County,County,55015,"pharmacies in Calumet County, WI",1
+7,WI,Wisconsin,Chippewa County,County,55017,"pharmacies in Chippewa County, WI",1
+8,WI,Wisconsin,Crawford County,County,55023,"pharmacies in Crawford County, WI",1
+9,WI,Wisconsin,Door County,County,55029,"pharmacies in Door County, WI",1
+10,WI,Wisconsin,Douglas County,County,55031,"pharmacies in Douglas County, WI",1
+11,WI,Wisconsin,Dunn County,County,55033,"pharmacies in Dunn County, WI",1
+12,WI,Wisconsin,Eau Claire County,County,55035,"pharmacies in Eau Claire County, WI",1
+13,WI,Wisconsin,Florence County,County,55037,"pharmacies in Florence County, WI",1
+14,WI,Wisconsin,Forest County,County,55041,"pharmacies in Forest County, WI",1
+15,WI,Wisconsin,Green County,County,55045,"pharmacies in Green County, WI",1
+16,WI,Wisconsin,Green Lake County,County,55047,"pharmacies in Green Lake County, WI",1
+17,WI,Wisconsin,Iowa County,County,55049,"pharmacies in Iowa County, WI",1
+18,WI,Wisconsin,Iron County,County,55051,"pharmacies in Iron County, WI",1
+19,WI,Wisconsin,Jackson County,County,55053,"pharmacies in Jackson County, WI",1
+20,WI,Wisconsin,Jefferson County,County,55055,"pharmacies in Jefferson County, WI",1
+21,WI,Wisconsin,Juneau County,County,55057,"pharmacies in Juneau County, WI",1
+22,WI,Wisconsin,Kenosha County,County,55059,"pharmacies in Kenosha County, WI",1
+23,WI,Wisconsin,Kewaunee County,County,55061,"pharmacies in Kewaunee County, WI",1
+24,WI,Wisconsin,La Crosse County,County,55063,"pharmacies in La Crosse County, WI",1
+25,WI,Wisconsin,Lafayette County,County,55065,"pharmacies in Lafayette County, WI",1
+26,WI,Wisconsin,Langlade County,County,55067,"pharmacies in Langlade County, WI",1
+27,WI,Wisconsin,Lincoln County,County,55069,"pharmacies in Lincoln County, WI",1
+28,WI,Wisconsin,Marquette County,County,55077,"pharmacies in Marquette County, WI",1
+29,WI,Wisconsin,Menominee County,County,55078,"pharmacies in Menominee County, WI",1
+30,WI,Wisconsin,Monroe County,County,55081,"pharmacies in Monroe County, WI",1
+31,WI,Wisconsin,Oconto County,County,55083,"pharmacies in Oconto County, WI",1
+32,WI,Wisconsin,Oneida County,County,55085,"pharmacies in Oneida County, WI",1
+33,WI,Wisconsin,Ozaukee County,County,55089,"pharmacies in Ozaukee County, WI",1
+34,WI,Wisconsin,Pepin County,County,55091,"pharmacies in Pepin County, WI",1
+35,WI,Wisconsin,Pierce County,County,55093,"pharmacies in Pierce County, WI",1
+36,WI,Wisconsin,Portage County,County,55097,"pharmacies in Portage County, WI",1
+37,WI,Wisconsin,Price County,County,55099,"pharmacies in Price County, WI",1
+38,WI,Wisconsin,Richland County,County,55103,"pharmacies in Richland County, WI",1
+39,WI,Wisconsin,Rock County,County,55105,"pharmacies in Rock County, WI",1
+40,WI,Wisconsin,Rusk County,County,55107,"pharmacies in Rusk County, WI",1
+41,WI,Wisconsin,Sawyer County,County,55113,"pharmacies in Sawyer County, WI",1
+42,WI,Wisconsin,Taylor County,County,55119,"pharmacies in Taylor County, WI",1
+43,WI,Wisconsin,Trempealeau County,County,55121,"pharmacies in Trempealeau County, WI",1
+44,WI,Wisconsin,Vernon County,County,55123,"pharmacies in Vernon County, WI",1
+45,WI,Wisconsin,Washburn County,County,55129,"pharmacies in Washburn County, WI",1
+46,WI,Wisconsin,Washington County,County,55131,"pharmacies in Washington County, WI",1
+47,WI,Wisconsin,Waupaca County,County,55135,"pharmacies in Waupaca County, WI",1
+48,WI,Wisconsin,Waushara County,County,55137,"pharmacies in Waushara County, WI",1

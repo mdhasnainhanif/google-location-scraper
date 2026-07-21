@@ -1,0 +1,15 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,AZ,Arizona,Apache County,County,4001,"pharmacies in Apache County, AZ",1
+2,AZ,Arizona,Cochise County,County,4003,"pharmacies in Cochise County, AZ",1
+3,AZ,Arizona,Coconino County,County,4005,"pharmacies in Coconino County, AZ",1
+4,AZ,Arizona,Gila County,County,4007,"pharmacies in Gila County, AZ",1
+5,AZ,Arizona,Graham County,County,4009,"pharmacies in Graham County, AZ",1
+6,AZ,Arizona,Greenlee County,County,4011,"pharmacies in Greenlee County, AZ",1
+7,AZ,Arizona,La Paz County,County,4012,"pharmacies in La Paz County, AZ",1
+8,AZ,Arizona,Maricopa County,County,4013,"pharmacies in Maricopa County, AZ",1
+9,AZ,Arizona,Mohave County,County,4015,"pharmacies in Mohave County, AZ",1
+10,AZ,Arizona,Navajo County,County,4017,"pharmacies in Navajo County, AZ",1
+11,AZ,Arizona,Pinal County,County,4021,"pharmacies in Pinal County, AZ",1
+12,AZ,Arizona,Santa Cruz County,County,4023,"pharmacies in Santa Cruz County, AZ",1
+13,AZ,Arizona,Yavapai County,County,4025,"pharmacies in Yavapai County, AZ",1
+14,AZ,Arizona,Yuma County,County,4027,"pharmacies in Yuma County, AZ",1

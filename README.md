@@ -1,5 +1,8 @@
 # Google Maps Scraper
 
+> **New developer on this fork?** Start with **[DEVELOPER.md](DEVELOPER.md)** — dependencies, Docker setup, USA pharmacy query generation, scrape scripts, and post-processing.  
+> This file below is the upstream project README (CLI / Web UI / API).
+
 <p align="center">
   <a href="https://github.com/gosom/google-maps-scraper/stargazers"><img src="https://img.shields.io/github/stars/gosom/google-maps-scraper?style=social" alt="GitHub Stars"></a>
   <a href="https://github.com/gosom/google-maps-scraper/network/members"><img src="https://img.shields.io/github/forks/gosom/google-maps-scraper?style=social" alt="GitHub Forks"></a>

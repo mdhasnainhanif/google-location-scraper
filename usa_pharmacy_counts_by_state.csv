@@ -1,0 +1,51 @@
+state_abbr,state_name,status,locality_count,county_count,parish_count,borough_count,census_area_count,independent_city_count,other_count,queries_file,counties_file
+AL,Alabama,done,67,67,0,0,0,0,0,usa_pharmacy_queries_done/AL_Alabama.txt,usa_pharmacy_queries_done/AL_Alabama_counties.csv
+AK,Alaska,pending,29,0,0,17,10,0,2,usa_pharmacy_queries_by_state/AK_Alaska.txt,usa_pharmacy_queries_by_state/AK_Alaska_counties.csv
+AZ,Arizona,done,15,15,0,0,0,0,0,usa_pharmacy_queries_done/AZ_Arizona.txt,usa_pharmacy_queries_done/AZ_Arizona_counties.csv
+AR,Arkansas,done,75,75,0,0,0,0,0,usa_pharmacy_queries_done/AR_Arkansas.txt,usa_pharmacy_queries_done/AR_Arkansas_counties.csv
+CA,California,pending,58,58,0,0,0,0,0,usa_pharmacy_queries_by_state/CA_California.txt,usa_pharmacy_queries_by_state/CA_California_counties.csv
+CO,Colorado,pending,64,64,0,0,0,0,0,usa_pharmacy_queries_by_state/CO_Colorado.txt,usa_pharmacy_queries_by_state/CO_Colorado_counties.csv
+CT,Connecticut,pending,8,8,0,0,0,0,0,usa_pharmacy_queries_by_state/CT_Connecticut.txt,usa_pharmacy_queries_by_state/CT_Connecticut_counties.csv
+DE,Delaware,pending,3,3,0,0,0,0,0,usa_pharmacy_queries_by_state/DE_Delaware.txt,usa_pharmacy_queries_by_state/DE_Delaware_counties.csv
+FL,Florida,pending,67,67,0,0,0,0,0,usa_pharmacy_queries_by_state/FL_Florida.txt,usa_pharmacy_queries_by_state/FL_Florida_counties.csv
+GA,Georgia,pending,159,159,0,0,0,0,0,usa_pharmacy_queries_by_state/GA_Georgia.txt,usa_pharmacy_queries_by_state/GA_Georgia_counties.csv
+HI,Hawaii,pending,5,5,0,0,0,0,0,usa_pharmacy_queries_by_state/HI_Hawaii.txt,usa_pharmacy_queries_by_state/HI_Hawaii_counties.csv
+ID,Idaho,pending,44,44,0,0,0,0,0,usa_pharmacy_queries_by_state/ID_Idaho.txt,usa_pharmacy_queries_by_state/ID_Idaho_counties.csv
+IL,Illinois,pending,102,102,0,0,0,0,0,usa_pharmacy_queries_by_state/IL_Illinois.txt,usa_pharmacy_queries_by_state/IL_Illinois_counties.csv
+IN,Indiana,pending,92,92,0,0,0,0,0,usa_pharmacy_queries_by_state/IN_Indiana.txt,usa_pharmacy_queries_by_state/IN_Indiana_counties.csv
+IA,Iowa,pending,99,99,0,0,0,0,0,usa_pharmacy_queries_by_state/IA_Iowa.txt,usa_pharmacy_queries_by_state/IA_Iowa_counties.csv
+KS,Kansas,pending,105,105,0,0,0,0,0,usa_pharmacy_queries_by_state/KS_Kansas.txt,usa_pharmacy_queries_by_state/KS_Kansas_counties.csv
+KY,Kentucky,pending,120,120,0,0,0,0,0,usa_pharmacy_queries_by_state/KY_Kentucky.txt,usa_pharmacy_queries_by_state/KY_Kentucky_counties.csv
+LA,Louisiana,pending,64,0,64,0,0,0,0,usa_pharmacy_queries_by_state/LA_Louisiana.txt,usa_pharmacy_queries_by_state/LA_Louisiana_counties.csv
+ME,Maine,pending,16,16,0,0,0,0,0,usa_pharmacy_queries_by_state/ME_Maine.txt,usa_pharmacy_queries_by_state/ME_Maine_counties.csv
+MD,Maryland,pending,24,23,0,0,0,1,0,usa_pharmacy_queries_by_state/MD_Maryland.txt,usa_pharmacy_queries_by_state/MD_Maryland_counties.csv
+MA,Massachusetts,pending,14,14,0,0,0,0,0,usa_pharmacy_queries_by_state/MA_Massachusetts.txt,usa_pharmacy_queries_by_state/MA_Massachusetts_counties.csv
+MI,Michigan,pending,83,83,0,0,0,0,0,usa_pharmacy_queries_by_state/MI_Michigan.txt,usa_pharmacy_queries_by_state/MI_Michigan_counties.csv
+MN,Minnesota,pending,87,87,0,0,0,0,0,usa_pharmacy_queries_by_state/MN_Minnesota.txt,usa_pharmacy_queries_by_state/MN_Minnesota_counties.csv
+MS,Mississippi,pending,82,82,0,0,0,0,0,usa_pharmacy_queries_by_state/MS_Mississippi.txt,usa_pharmacy_queries_by_state/MS_Mississippi_counties.csv
+MO,Missouri,pending,115,114,0,0,0,1,0,usa_pharmacy_queries_by_state/MO_Missouri.txt,usa_pharmacy_queries_by_state/MO_Missouri_counties.csv
+MT,Montana,pending,56,56,0,0,0,0,0,usa_pharmacy_queries_by_state/MT_Montana.txt,usa_pharmacy_queries_by_state/MT_Montana_counties.csv
+NE,Nebraska,pending,93,93,0,0,0,0,0,usa_pharmacy_queries_by_state/NE_Nebraska.txt,usa_pharmacy_queries_by_state/NE_Nebraska_counties.csv
+NV,Nevada,pending,17,16,0,0,0,1,0,usa_pharmacy_queries_by_state/NV_Nevada.txt,usa_pharmacy_queries_by_state/NV_Nevada_counties.csv
+NH,New Hampshire,pending,10,10,0,0,0,0,0,usa_pharmacy_queries_by_state/NH_New_Hampshire.txt,usa_pharmacy_queries_by_state/NH_New_Hampshire_counties.csv
+NJ,New Jersey,pending,21,21,0,0,0,0,0,usa_pharmacy_queries_by_state/NJ_New_Jersey.txt,usa_pharmacy_queries_by_state/NJ_New_Jersey_counties.csv
+NM,New Mexico,pending,33,33,0,0,0,0,0,usa_pharmacy_queries_by_state/NM_New_Mexico.txt,usa_pharmacy_queries_by_state/NM_New_Mexico_counties.csv
+NY,New York,pending,62,62,0,0,0,0,0,usa_pharmacy_queries_by_state/NY_New_York.txt,usa_pharmacy_queries_by_state/NY_New_York_counties.csv
+NC,North Carolina,pending,100,100,0,0,0,0,0,usa_pharmacy_queries_by_state/NC_North_Carolina.txt,usa_pharmacy_queries_by_state/NC_North_Carolina_counties.csv
+ND,North Dakota,pending,53,53,0,0,0,0,0,usa_pharmacy_queries_by_state/ND_North_Dakota.txt,usa_pharmacy_queries_by_state/ND_North_Dakota_counties.csv
+OH,Ohio,pending,88,88,0,0,0,0,0,usa_pharmacy_queries_by_state/OH_Ohio.txt,usa_pharmacy_queries_by_state/OH_Ohio_counties.csv
+OK,Oklahoma,pending,77,77,0,0,0,0,0,usa_pharmacy_queries_by_state/OK_Oklahoma.txt,usa_pharmacy_queries_by_state/OK_Oklahoma_counties.csv
+OR,Oregon,pending,36,36,0,0,0,0,0,usa_pharmacy_queries_by_state/OR_Oregon.txt,usa_pharmacy_queries_by_state/OR_Oregon_counties.csv
+PA,Pennsylvania,pending,67,67,0,0,0,0,0,usa_pharmacy_queries_by_state/PA_Pennsylvania.txt,usa_pharmacy_queries_by_state/PA_Pennsylvania_counties.csv
+RI,Rhode Island,pending,5,5,0,0,0,0,0,usa_pharmacy_queries_by_state/RI_Rhode_Island.txt,usa_pharmacy_queries_by_state/RI_Rhode_Island_counties.csv
+SC,South Carolina,pending,46,46,0,0,0,0,0,usa_pharmacy_queries_by_state/SC_South_Carolina.txt,usa_pharmacy_queries_by_state/SC_South_Carolina_counties.csv
+SD,South Dakota,pending,66,66,0,0,0,0,0,usa_pharmacy_queries_by_state/SD_South_Dakota.txt,usa_pharmacy_queries_by_state/SD_South_Dakota_counties.csv
+TN,Tennessee,pending,95,95,0,0,0,0,0,usa_pharmacy_queries_by_state/TN_Tennessee.txt,usa_pharmacy_queries_by_state/TN_Tennessee_counties.csv
+TX,Texas,pending,254,254,0,0,0,0,0,usa_pharmacy_queries_by_state/TX_Texas.txt,usa_pharmacy_queries_by_state/TX_Texas_counties.csv
+UT,Utah,pending,29,29,0,0,0,0,0,usa_pharmacy_queries_by_state/UT_Utah.txt,usa_pharmacy_queries_by_state/UT_Utah_counties.csv
+VT,Vermont,pending,14,14,0,0,0,0,0,usa_pharmacy_queries_by_state/VT_Vermont.txt,usa_pharmacy_queries_by_state/VT_Vermont_counties.csv
+VA,Virginia,pending,134,95,0,0,0,39,0,usa_pharmacy_queries_by_state/VA_Virginia.txt,usa_pharmacy_queries_by_state/VA_Virginia_counties.csv
+WA,Washington,pending,39,39,0,0,0,0,0,usa_pharmacy_queries_by_state/WA_Washington.txt,usa_pharmacy_queries_by_state/WA_Washington_counties.csv
+WV,West Virginia,pending,55,55,0,0,0,0,0,usa_pharmacy_queries_by_state/WV_West_Virginia.txt,usa_pharmacy_queries_by_state/WV_West_Virginia_counties.csv
+WI,Wisconsin,pending,72,72,0,0,0,0,0,usa_pharmacy_queries_by_state/WI_Wisconsin.txt,usa_pharmacy_queries_by_state/WI_Wisconsin_counties.csv
+WY,Wyoming,pending,23,23,0,0,0,0,0,usa_pharmacy_queries_by_state/WY_Wyoming.txt,usa_pharmacy_queries_by_state/WY_Wyoming_counties.csv

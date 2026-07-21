@@ -1,0 +1,76 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,IA,Iowa,Adair County,County,19001,"pharmacies in Adair County, IA",1
+2,IA,Iowa,Adams County,County,19003,"pharmacies in Adams County, IA",1
+3,IA,Iowa,Allamakee County,County,19005,"pharmacies in Allamakee County, IA",1
+4,IA,Iowa,Appanoose County,County,19007,"pharmacies in Appanoose County, IA",1
+5,IA,Iowa,Audubon County,County,19009,"pharmacies in Audubon County, IA",1
+6,IA,Iowa,Boone County,County,19015,"pharmacies in Boone County, IA",1
+7,IA,Iowa,Bremer County,County,19017,"pharmacies in Bremer County, IA",1
+8,IA,Iowa,Buchanan County,County,19019,"pharmacies in Buchanan County, IA",1
+9,IA,Iowa,Buena Vista County,County,19021,"pharmacies in Buena Vista County, IA",1
+10,IA,Iowa,Butler County,County,19023,"pharmacies in Butler County, IA",1
+11,IA,Iowa,Calhoun County,County,19025,"pharmacies in Calhoun County, IA",1
+12,IA,Iowa,Cass County,County,19029,"pharmacies in Cass County, IA",1
+13,IA,Iowa,Cedar County,County,19031,"pharmacies in Cedar County, IA",1
+14,IA,Iowa,Cerro Gordo County,County,19033,"pharmacies in Cerro Gordo County, IA",1
+15,IA,Iowa,Cherokee County,County,19035,"pharmacies in Cherokee County, IA",1
+16,IA,Iowa,Chickasaw County,County,19037,"pharmacies in Chickasaw County, IA",1
+17,IA,Iowa,Clarke County,County,19039,"pharmacies in Clarke County, IA",1
+18,IA,Iowa,Clay County,County,19041,"pharmacies in Clay County, IA",1
+19,IA,Iowa,Crawford County,County,19047,"pharmacies in Crawford County, IA",1
+20,IA,Iowa,Davis County,County,19051,"pharmacies in Davis County, IA",1
+21,IA,Iowa,Decatur County,County,19053,"pharmacies in Decatur County, IA",1
+22,IA,Iowa,Delaware County,County,19055,"pharmacies in Delaware County, IA",1
+23,IA,Iowa,Des Moines County,County,19057,"pharmacies in Des Moines County, IA",1
+24,IA,Iowa,Dickinson County,County,19059,"pharmacies in Dickinson County, IA",1
+25,IA,Iowa,Emmet County,County,19063,"pharmacies in Emmet County, IA",1
+26,IA,Iowa,Floyd County,County,19067,"pharmacies in Floyd County, IA",1
+27,IA,Iowa,Franklin County,County,19069,"pharmacies in Franklin County, IA",1
+28,IA,Iowa,Fremont County,County,19071,"pharmacies in Fremont County, IA",1
+29,IA,Iowa,Greene County,County,19073,"pharmacies in Greene County, IA",1
+30,IA,Iowa,Grundy County,County,19075,"pharmacies in Grundy County, IA",1
+31,IA,Iowa,Guthrie County,County,19077,"pharmacies in Guthrie County, IA",1
+32,IA,Iowa,Hamilton County,County,19079,"pharmacies in Hamilton County, IA",1
+33,IA,Iowa,Hancock County,County,19081,"pharmacies in Hancock County, IA",1
+34,IA,Iowa,Hardin County,County,19083,"pharmacies in Hardin County, IA",1
+35,IA,Iowa,Harrison County,County,19085,"pharmacies in Harrison County, IA",1
+36,IA,Iowa,Henry County,County,19087,"pharmacies in Henry County, IA",1
+37,IA,Iowa,Howard County,County,19089,"pharmacies in Howard County, IA",1
+38,IA,Iowa,Humboldt County,County,19091,"pharmacies in Humboldt County, IA",1
+39,IA,Iowa,Ida County,County,19093,"pharmacies in Ida County, IA",1
+40,IA,Iowa,Jasper County,County,19099,"pharmacies in Jasper County, IA",1
+41,IA,Iowa,Jefferson County,County,19101,"pharmacies in Jefferson County, IA",1
+42,IA,Iowa,Jones County,County,19105,"pharmacies in Jones County, IA",1
+43,IA,Iowa,Lee County,County,19111,"pharmacies in Lee County, IA",1
+44,IA,Iowa,Louisa County,County,19115,"pharmacies in Louisa County, IA",1
+45,IA,Iowa,Lucas County,County,19117,"pharmacies in Lucas County, IA",1
+46,IA,Iowa,Lyon County,County,19119,"pharmacies in Lyon County, IA",1
+47,IA,Iowa,Madison County,County,19121,"pharmacies in Madison County, IA",1
+48,IA,Iowa,Mahaska County,County,19123,"pharmacies in Mahaska County, IA",1
+49,IA,Iowa,Marion County,County,19125,"pharmacies in Marion County, IA",1
+50,IA,Iowa,Mills County,County,19129,"pharmacies in Mills County, IA",1
+51,IA,Iowa,Mitchell County,County,19131,"pharmacies in Mitchell County, IA",1
+52,IA,Iowa,Monona County,County,19133,"pharmacies in Monona County, IA",1
+53,IA,Iowa,Monroe County,County,19135,"pharmacies in Monroe County, IA",1
+54,IA,Iowa,Montgomery County,County,19137,"pharmacies in Montgomery County, IA",1
+55,IA,Iowa,Muscatine County,County,19139,"pharmacies in Muscatine County, IA",1
+56,IA,Iowa,O'Brien County,County,19141,"pharmacies in O'Brien County, IA",1
+57,IA,Iowa,Osceola County,County,19143,"pharmacies in Osceola County, IA",1
+58,IA,Iowa,Page County,County,19145,"pharmacies in Page County, IA",1
+59,IA,Iowa,Palo Alto County,County,19147,"pharmacies in Palo Alto County, IA",1
+60,IA,Iowa,Plymouth County,County,19149,"pharmacies in Plymouth County, IA",1
+61,IA,Iowa,Pocahontas County,County,19151,"pharmacies in Pocahontas County, IA",1
+62,IA,Iowa,Poweshiek County,County,19157,"pharmacies in Poweshiek County, IA",1
+63,IA,Iowa,Ringgold County,County,19159,"pharmacies in Ringgold County, IA",1
+64,IA,Iowa,Sac County,County,19161,"pharmacies in Sac County, IA",1
+65,IA,Iowa,Shelby County,County,19165,"pharmacies in Shelby County, IA",1
+66,IA,Iowa,Taylor County,County,19173,"pharmacies in Taylor County, IA",1
+67,IA,Iowa,Union County,County,19175,"pharmacies in Union County, IA",1
+68,IA,Iowa,Van Buren County,County,19177,"pharmacies in Van Buren County, IA",1
+69,IA,Iowa,Wapello County,County,19179,"pharmacies in Wapello County, IA",1
+70,IA,Iowa,Washington County,County,19183,"pharmacies in Washington County, IA",1
+71,IA,Iowa,Wayne County,County,19185,"pharmacies in Wayne County, IA",1
+72,IA,Iowa,Winnebago County,County,19189,"pharmacies in Winnebago County, IA",1
+73,IA,Iowa,Winneshiek County,County,19191,"pharmacies in Winneshiek County, IA",1
+74,IA,Iowa,Worth County,County,19195,"pharmacies in Worth County, IA",1
+75,IA,Iowa,Wright County,County,19197,"pharmacies in Wright County, IA",1

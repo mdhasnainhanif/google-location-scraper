@@ -1,0 +1,11 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,NY,New York,Cortland County,County,36023,"pharmacies in Cortland County, NY",1
+2,NY,New York,Fulton County,County,36035,"pharmacies in Fulton County, NY",1
+3,NY,New York,Hamilton County,County,36041,"pharmacies in Hamilton County, NY",1
+4,NY,New York,Montgomery County,County,36057,"pharmacies in Montgomery County, NY",1
+5,NY,New York,Orleans County,County,36073,"pharmacies in Orleans County, NY",1
+6,NY,New York,Putnam County,County,36079,"pharmacies in Putnam County, NY",1
+7,NY,New York,Schuyler County,County,36097,"pharmacies in Schuyler County, NY",1
+8,NY,New York,Seneca County,County,36099,"pharmacies in Seneca County, NY",1
+9,NY,New York,Tompkins County,County,36109,"pharmacies in Tompkins County, NY",1
+10,NY,New York,Yates County,County,36123,"pharmacies in Yates County, NY",1

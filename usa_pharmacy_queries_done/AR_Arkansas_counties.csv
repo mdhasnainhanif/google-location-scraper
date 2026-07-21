@@ -1,0 +1,65 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,AR,Arkansas,Arkansas County,County,5001,"pharmacies in Arkansas County, AR",1
+2,AR,Arkansas,Ashley County,County,5003,"pharmacies in Ashley County, AR",1
+3,AR,Arkansas,Baxter County,County,5005,"pharmacies in Baxter County, AR",1
+4,AR,Arkansas,Boone County,County,5009,"pharmacies in Boone County, AR",1
+5,AR,Arkansas,Bradley County,County,5011,"pharmacies in Bradley County, AR",1
+6,AR,Arkansas,Calhoun County,County,5013,"pharmacies in Calhoun County, AR",1
+7,AR,Arkansas,Carroll County,County,5015,"pharmacies in Carroll County, AR",1
+8,AR,Arkansas,Chicot County,County,5017,"pharmacies in Chicot County, AR",1
+9,AR,Arkansas,Clark County,County,5019,"pharmacies in Clark County, AR",1
+10,AR,Arkansas,Clay County,County,5021,"pharmacies in Clay County, AR",1
+11,AR,Arkansas,Cleburne County,County,5023,"pharmacies in Cleburne County, AR",1
+12,AR,Arkansas,Cleveland County,County,5025,"pharmacies in Cleveland County, AR",1
+13,AR,Arkansas,Columbia County,County,5027,"pharmacies in Columbia County, AR",1
+14,AR,Arkansas,Conway County,County,5029,"pharmacies in Conway County, AR",1
+15,AR,Arkansas,Crawford County,County,5033,"pharmacies in Crawford County, AR",1
+16,AR,Arkansas,Crittenden County,County,5035,"pharmacies in Crittenden County, AR",1
+17,AR,Arkansas,Cross County,County,5037,"pharmacies in Cross County, AR",1
+18,AR,Arkansas,Dallas County,County,5039,"pharmacies in Dallas County, AR",1
+19,AR,Arkansas,Desha County,County,5041,"pharmacies in Desha County, AR",1
+20,AR,Arkansas,Drew County,County,5043,"pharmacies in Drew County, AR",1
+21,AR,Arkansas,Faulkner County,County,5045,"pharmacies in Faulkner County, AR",1
+22,AR,Arkansas,Franklin County,County,5047,"pharmacies in Franklin County, AR",1
+23,AR,Arkansas,Fulton County,County,5049,"pharmacies in Fulton County, AR",1
+24,AR,Arkansas,Garland County,County,5051,"pharmacies in Garland County, AR",1
+25,AR,Arkansas,Grant County,County,5053,"pharmacies in Grant County, AR",1
+26,AR,Arkansas,Greene County,County,5055,"pharmacies in Greene County, AR",1
+27,AR,Arkansas,Hempstead County,County,5057,"pharmacies in Hempstead County, AR",1
+28,AR,Arkansas,Hot Spring County,County,5059,"pharmacies in Hot Spring County, AR",1
+29,AR,Arkansas,Howard County,County,5061,"pharmacies in Howard County, AR",1
+30,AR,Arkansas,Jackson County,County,5067,"pharmacies in Jackson County, AR",1
+31,AR,Arkansas,Jefferson County,County,5069,"pharmacies in Jefferson County, AR",1
+32,AR,Arkansas,Johnson County,County,5071,"pharmacies in Johnson County, AR",1
+33,AR,Arkansas,Lafayette County,County,5073,"pharmacies in Lafayette County, AR",1
+34,AR,Arkansas,Lee County,County,5077,"pharmacies in Lee County, AR",1
+35,AR,Arkansas,Lincoln County,County,5079,"pharmacies in Lincoln County, AR",1
+36,AR,Arkansas,Little River County,County,5081,"pharmacies in Little River County, AR",1
+37,AR,Arkansas,Logan County,County,5083,"pharmacies in Logan County, AR",1
+38,AR,Arkansas,Lonoke County,County,5085,"pharmacies in Lonoke County, AR",1
+39,AR,Arkansas,Madison County,County,5087,"pharmacies in Madison County, AR",1
+40,AR,Arkansas,Marion County,County,5089,"pharmacies in Marion County, AR",1
+41,AR,Arkansas,Miller County,County,5091,"pharmacies in Miller County, AR",1
+42,AR,Arkansas,Monroe County,County,5095,"pharmacies in Monroe County, AR",1
+43,AR,Arkansas,Montgomery County,County,5097,"pharmacies in Montgomery County, AR",1
+44,AR,Arkansas,Nevada County,County,5099,"pharmacies in Nevada County, AR",1
+45,AR,Arkansas,Newton County,County,5101,"pharmacies in Newton County, AR",1
+46,AR,Arkansas,Ouachita County,County,5103,"pharmacies in Ouachita County, AR",1
+47,AR,Arkansas,Perry County,County,5105,"pharmacies in Perry County, AR",1
+48,AR,Arkansas,Pike County,County,5109,"pharmacies in Pike County, AR",1
+49,AR,Arkansas,Poinsett County,County,5111,"pharmacies in Poinsett County, AR",1
+50,AR,Arkansas,Polk County,County,5113,"pharmacies in Polk County, AR",1
+51,AR,Arkansas,Pope County,County,5115,"pharmacies in Pope County, AR",1
+52,AR,Arkansas,Prairie County,County,5117,"pharmacies in Prairie County, AR",1
+53,AR,Arkansas,Randolph County,County,5121,"pharmacies in Randolph County, AR",1
+54,AR,Arkansas,Saline County,County,5125,"pharmacies in Saline County, AR",1
+55,AR,Arkansas,Scott County,County,5127,"pharmacies in Scott County, AR",1
+56,AR,Arkansas,Searcy County,County,5129,"pharmacies in Searcy County, AR",1
+57,AR,Arkansas,Sevier County,County,5133,"pharmacies in Sevier County, AR",1
+58,AR,Arkansas,Sharp County,County,5135,"pharmacies in Sharp County, AR",1
+59,AR,Arkansas,St. Francis County,County,5123,"pharmacies in St. Francis County, AR",1
+60,AR,Arkansas,Stone County,County,5137,"pharmacies in Stone County, AR",1
+61,AR,Arkansas,Union County,County,5139,"pharmacies in Union County, AR",1
+62,AR,Arkansas,Van Buren County,County,5141,"pharmacies in Van Buren County, AR",1
+63,AR,Arkansas,Woodruff County,County,5147,"pharmacies in Woodruff County, AR",1
+64,AR,Arkansas,Yell County,County,5149,"pharmacies in Yell County, AR",1

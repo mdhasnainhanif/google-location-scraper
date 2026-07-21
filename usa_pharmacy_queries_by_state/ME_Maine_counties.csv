@@ -1,0 +1,3 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,ME,Maine,Piscataquis County,County,23021,"pharmacies in Piscataquis County, ME",1
+2,ME,Maine,Sagadahoc County,County,23023,"pharmacies in Sagadahoc County, ME",1

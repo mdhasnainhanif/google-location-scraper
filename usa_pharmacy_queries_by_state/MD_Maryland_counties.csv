@@ -1,0 +1,5 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,MD,Maryland,Baltimore County,County,24005,"pharmacies in Baltimore County, MD",1
+2,MD,Maryland,Prince George's County,County,24033,"pharmacies in Prince George's County, MD",1
+3,MD,Maryland,Queen Anne's County,County,24035,"pharmacies in Queen Anne's County, MD",1
+4,MD,Maryland,St. Mary's County,County,24037,"pharmacies in St. Mary's County, MD",1

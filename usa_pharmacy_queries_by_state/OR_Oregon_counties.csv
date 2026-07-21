@@ -1,0 +1,25 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,OR,Oregon,Baker County,County,41001,"pharmacies in Baker County, OR",1
+2,OR,Oregon,Benton County,County,41003,"pharmacies in Benton County, OR",1
+3,OR,Oregon,Clatsop County,County,41007,"pharmacies in Clatsop County, OR",1
+4,OR,Oregon,Columbia County,County,41009,"pharmacies in Columbia County, OR",1
+5,OR,Oregon,Coos County,County,41011,"pharmacies in Coos County, OR",1
+6,OR,Oregon,Crook County,County,41013,"pharmacies in Crook County, OR",1
+7,OR,Oregon,Curry County,County,41015,"pharmacies in Curry County, OR",1
+8,OR,Oregon,Deschutes County,County,41017,"pharmacies in Deschutes County, OR",1
+9,OR,Oregon,Gilliam County,County,41021,"pharmacies in Gilliam County, OR",1
+10,OR,Oregon,Grant County,County,41023,"pharmacies in Grant County, OR",1
+11,OR,Oregon,Harney County,County,41025,"pharmacies in Harney County, OR",1
+12,OR,Oregon,Hood River County,County,41027,"pharmacies in Hood River County, OR",1
+13,OR,Oregon,Jefferson County,County,41031,"pharmacies in Jefferson County, OR",1
+14,OR,Oregon,Josephine County,County,41033,"pharmacies in Josephine County, OR",1
+15,OR,Oregon,Lake County,County,41037,"pharmacies in Lake County, OR",1
+16,OR,Oregon,Malheur County,County,41045,"pharmacies in Malheur County, OR",1
+17,OR,Oregon,Morrow County,County,41049,"pharmacies in Morrow County, OR",1
+18,OR,Oregon,Polk County,County,41053,"pharmacies in Polk County, OR",1
+19,OR,Oregon,Sherman County,County,41055,"pharmacies in Sherman County, OR",1
+20,OR,Oregon,Union County,County,41061,"pharmacies in Union County, OR",1
+21,OR,Oregon,Wallowa County,County,41063,"pharmacies in Wallowa County, OR",1
+22,OR,Oregon,Wasco County,County,41065,"pharmacies in Wasco County, OR",1
+23,OR,Oregon,Wheeler County,County,41069,"pharmacies in Wheeler County, OR",1
+24,OR,Oregon,Yamhill County,County,41071,"pharmacies in Yamhill County, OR",1

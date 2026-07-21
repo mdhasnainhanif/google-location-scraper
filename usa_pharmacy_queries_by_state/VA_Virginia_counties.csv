@@ -1,0 +1,115 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,VA,Virginia,Alexandria City,Independent City,51510,"pharmacies in Alexandria City, VA",1
+2,VA,Virginia,Alleghany County,County,51005,"pharmacies in Alleghany County, VA",1
+3,VA,Virginia,Amelia County,County,51007,"pharmacies in Amelia County, VA",1
+4,VA,Virginia,Amherst County,County,51009,"pharmacies in Amherst County, VA",1
+5,VA,Virginia,Appomattox County,County,51011,"pharmacies in Appomattox County, VA",1
+6,VA,Virginia,Arlington County,County,51013,"pharmacies in Arlington County, VA",1
+7,VA,Virginia,Bath County,County,51017,"pharmacies in Bath County, VA",1
+8,VA,Virginia,Bedford City,Independent City,51515,"pharmacies in Bedford City, VA",1
+9,VA,Virginia,Bedford County,County,51019,"pharmacies in Bedford County, VA",1
+10,VA,Virginia,Bland County,County,51021,"pharmacies in Bland County, VA",1
+11,VA,Virginia,Botetourt County,County,51023,"pharmacies in Botetourt County, VA",1
+12,VA,Virginia,Bristol City,Independent City,51520,"pharmacies in Bristol City, VA",1
+13,VA,Virginia,Buckingham County,County,51029,"pharmacies in Buckingham County, VA",1
+14,VA,Virginia,Buena Vista City,Independent City,51530,"pharmacies in Buena Vista City, VA",1
+15,VA,Virginia,Campbell County,County,51031,"pharmacies in Campbell County, VA",1
+16,VA,Virginia,Caroline County,County,51033,"pharmacies in Caroline County, VA",1
+17,VA,Virginia,Carroll County,County,51035,"pharmacies in Carroll County, VA",1
+18,VA,Virginia,Charles City County,County,51036,"pharmacies in Charles City County, VA",1
+19,VA,Virginia,Charlotte County,County,51037,"pharmacies in Charlotte County, VA",1
+20,VA,Virginia,Charlottesville City,Independent City,51540,"pharmacies in Charlottesville City, VA",1
+21,VA,Virginia,Chesapeake City,Independent City,51550,"pharmacies in Chesapeake City, VA",1
+22,VA,Virginia,Clarke County,County,51043,"pharmacies in Clarke County, VA",1
+23,VA,Virginia,Colonial Heights City,Independent City,51570,"pharmacies in Colonial Heights City, VA",1
+24,VA,Virginia,Covington City,Independent City,51580,"pharmacies in Covington City, VA",1
+25,VA,Virginia,Craig County,County,51045,"pharmacies in Craig County, VA",1
+26,VA,Virginia,Cumberland County,County,51049,"pharmacies in Cumberland County, VA",1
+27,VA,Virginia,Danville City,Independent City,51590,"pharmacies in Danville City, VA",1
+28,VA,Virginia,Dickenson County,County,51051,"pharmacies in Dickenson County, VA",1
+29,VA,Virginia,Dinwiddie County,County,51053,"pharmacies in Dinwiddie County, VA",1
+30,VA,Virginia,Emporia City,Independent City,51595,"pharmacies in Emporia City, VA",1
+31,VA,Virginia,Essex County,County,51057,"pharmacies in Essex County, VA",1
+32,VA,Virginia,Fairfax County,County,51059,"pharmacies in Fairfax County, VA",1
+33,VA,Virginia,Falls Church City,Independent City,51610,"pharmacies in Falls Church City, VA",1
+34,VA,Virginia,Floyd County,County,51063,"pharmacies in Floyd County, VA",1
+35,VA,Virginia,Fluvanna County,County,51065,"pharmacies in Fluvanna County, VA",1
+36,VA,Virginia,Franklin City,Independent City,51620,"pharmacies in Franklin City, VA",1
+37,VA,Virginia,Franklin County,County,51067,"pharmacies in Franklin County, VA",1
+38,VA,Virginia,Frederick County,County,51069,"pharmacies in Frederick County, VA",1
+39,VA,Virginia,Fredericksburg City,Independent City,51630,"pharmacies in Fredericksburg City, VA",1
+40,VA,Virginia,Galax City,Independent City,51640,"pharmacies in Galax City, VA",1
+41,VA,Virginia,Giles County,County,51071,"pharmacies in Giles County, VA",1
+42,VA,Virginia,Gloucester County,County,51073,"pharmacies in Gloucester County, VA",1
+43,VA,Virginia,Goochland County,County,51075,"pharmacies in Goochland County, VA",1
+44,VA,Virginia,Grayson County,County,51077,"pharmacies in Grayson County, VA",1
+45,VA,Virginia,Greene County,County,51079,"pharmacies in Greene County, VA",1
+46,VA,Virginia,Greensville County,County,51081,"pharmacies in Greensville County, VA",1
+47,VA,Virginia,Halifax County,County,51083,"pharmacies in Halifax County, VA",1
+48,VA,Virginia,Hampton City,Independent City,51650,"pharmacies in Hampton City, VA",1
+49,VA,Virginia,Hanover County,County,51085,"pharmacies in Hanover County, VA",1
+50,VA,Virginia,Harrisonburg City,Independent City,51660,"pharmacies in Harrisonburg City, VA",1
+51,VA,Virginia,Henry County,County,51089,"pharmacies in Henry County, VA",1
+52,VA,Virginia,Highland County,County,51091,"pharmacies in Highland County, VA",1
+53,VA,Virginia,Hopewell City,Independent City,51670,"pharmacies in Hopewell City, VA",1
+54,VA,Virginia,Isle of Wight County,County,51093,"pharmacies in Isle of Wight County, VA",1
+55,VA,Virginia,James City County,County,51095,"pharmacies in James City County, VA",1
+56,VA,Virginia,King and Queen County,County,51097,"pharmacies in King and Queen County, VA",1
+57,VA,Virginia,King George County,County,51099,"pharmacies in King George County, VA",1
+58,VA,Virginia,King William County,County,51101,"pharmacies in King William County, VA",1
+59,VA,Virginia,Lancaster County,County,51103,"pharmacies in Lancaster County, VA",1
+60,VA,Virginia,Lee County,County,51105,"pharmacies in Lee County, VA",1
+61,VA,Virginia,Lexington City,Independent City,51678,"pharmacies in Lexington City, VA",1
+62,VA,Virginia,Louisa County,County,51109,"pharmacies in Louisa County, VA",1
+63,VA,Virginia,Lunenburg County,County,51111,"pharmacies in Lunenburg County, VA",1
+64,VA,Virginia,Lynchburg City,Independent City,51680,"pharmacies in Lynchburg City, VA",1
+65,VA,Virginia,Manassas City,Independent City,51683,"pharmacies in Manassas City, VA",1
+66,VA,Virginia,Manassas Park City,Independent City,51685,"pharmacies in Manassas Park City, VA",1
+67,VA,Virginia,Martinsville City,Independent City,51690,"pharmacies in Martinsville City, VA",1
+68,VA,Virginia,Mecklenburg County,County,51117,"pharmacies in Mecklenburg County, VA",1
+69,VA,Virginia,Middlesex County,County,51119,"pharmacies in Middlesex County, VA",1
+70,VA,Virginia,Montgomery County,County,51121,"pharmacies in Montgomery County, VA",1
+71,VA,Virginia,New Kent County,County,51127,"pharmacies in New Kent County, VA",1
+72,VA,Virginia,Newport News City,Independent City,51700,"pharmacies in Newport News City, VA",1
+73,VA,Virginia,Northampton County,County,51131,"pharmacies in Northampton County, VA",1
+74,VA,Virginia,Northumberland County,County,51133,"pharmacies in Northumberland County, VA",1
+75,VA,Virginia,Norton City,Independent City,51720,"pharmacies in Norton City, VA",1
+76,VA,Virginia,Nottoway County,County,51135,"pharmacies in Nottoway County, VA",1
+77,VA,Virginia,Orange County,County,51137,"pharmacies in Orange County, VA",1
+78,VA,Virginia,Page County,County,51139,"pharmacies in Page County, VA",1
+79,VA,Virginia,Patrick County,County,51141,"pharmacies in Patrick County, VA",1
+80,VA,Virginia,Petersburg City,Independent City,51730,"pharmacies in Petersburg City, VA",1
+81,VA,Virginia,Poquoson City,Independent City,51735,"pharmacies in Poquoson City, VA",1
+82,VA,Virginia,Portsmouth City,Independent City,51740,"pharmacies in Portsmouth City, VA",1
+83,VA,Virginia,Powhatan County,County,51145,"pharmacies in Powhatan County, VA",1
+84,VA,Virginia,Prince Edward County,County,51147,"pharmacies in Prince Edward County, VA",1
+85,VA,Virginia,Prince George County,County,51149,"pharmacies in Prince George County, VA",1
+86,VA,Virginia,Pulaski County,County,51155,"pharmacies in Pulaski County, VA",1
+87,VA,Virginia,Radford City,Independent City,51750,"pharmacies in Radford City, VA",1
+88,VA,Virginia,Rappahannock County,County,51157,"pharmacies in Rappahannock County, VA",1
+89,VA,Virginia,Richmond City,Independent City,51760,"pharmacies in Richmond City, VA",1
+90,VA,Virginia,Richmond County,County,51159,"pharmacies in Richmond County, VA",1
+91,VA,Virginia,Roanoke City,Independent City,51770,"pharmacies in Roanoke City, VA",1
+92,VA,Virginia,Roanoke County,County,51161,"pharmacies in Roanoke County, VA",1
+93,VA,Virginia,Rockbridge County,County,51163,"pharmacies in Rockbridge County, VA",1
+94,VA,Virginia,Russell County,County,51167,"pharmacies in Russell County, VA",1
+95,VA,Virginia,Salem City,Independent City,51775,"pharmacies in Salem City, VA",1
+96,VA,Virginia,Scott County,County,51169,"pharmacies in Scott County, VA",1
+97,VA,Virginia,Smyth County,County,51173,"pharmacies in Smyth County, VA",1
+98,VA,Virginia,Southampton County,County,51175,"pharmacies in Southampton County, VA",1
+99,VA,Virginia,Spotsylvania County,County,51177,"pharmacies in Spotsylvania County, VA",1
+100,VA,Virginia,Stafford County,County,51179,"pharmacies in Stafford County, VA",1
+101,VA,Virginia,Staunton City,Independent City,51790,"pharmacies in Staunton City, VA",1
+102,VA,Virginia,Suffolk City,Independent City,51800,"pharmacies in Suffolk City, VA",1
+103,VA,Virginia,Surry County,County,51181,"pharmacies in Surry County, VA",1
+104,VA,Virginia,Sussex County,County,51183,"pharmacies in Sussex County, VA",1
+105,VA,Virginia,Virginia Beach City,Independent City,51810,"pharmacies in Virginia Beach City, VA",1
+106,VA,Virginia,Warren County,County,51187,"pharmacies in Warren County, VA",1
+107,VA,Virginia,Washington County,County,51191,"pharmacies in Washington County, VA",1
+108,VA,Virginia,Waynesboro City,Independent City,51820,"pharmacies in Waynesboro City, VA",1
+109,VA,Virginia,Westmoreland County,County,51193,"pharmacies in Westmoreland County, VA",1
+110,VA,Virginia,Williamsburg City,Independent City,51830,"pharmacies in Williamsburg City, VA",1
+111,VA,Virginia,Winchester City,Independent City,51840,"pharmacies in Winchester City, VA",1
+112,VA,Virginia,Wise County,County,51195,"pharmacies in Wise County, VA",1
+113,VA,Virginia,Wythe County,County,51197,"pharmacies in Wythe County, VA",1
+114,VA,Virginia,York County,County,51199,"pharmacies in York County, VA",1

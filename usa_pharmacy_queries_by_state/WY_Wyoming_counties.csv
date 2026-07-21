@@ -1,0 +1,20 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,WY,Wyoming,Albany County,County,56001,"pharmacies in Albany County, WY",1
+2,WY,Wyoming,Campbell County,County,56005,"pharmacies in Campbell County, WY",1
+3,WY,Wyoming,Carbon County,County,56007,"pharmacies in Carbon County, WY",1
+4,WY,Wyoming,Converse County,County,56009,"pharmacies in Converse County, WY",1
+5,WY,Wyoming,Crook County,County,56011,"pharmacies in Crook County, WY",1
+6,WY,Wyoming,Goshen County,County,56015,"pharmacies in Goshen County, WY",1
+7,WY,Wyoming,Hot Springs County,County,56017,"pharmacies in Hot Springs County, WY",1
+8,WY,Wyoming,Johnson County,County,56019,"pharmacies in Johnson County, WY",1
+9,WY,Wyoming,Laramie County,County,56021,"pharmacies in Laramie County, WY",1
+10,WY,Wyoming,Natrona County,County,56025,"pharmacies in Natrona County, WY",1
+11,WY,Wyoming,Niobrara County,County,56027,"pharmacies in Niobrara County, WY",1
+12,WY,Wyoming,Park County,County,56029,"pharmacies in Park County, WY",1
+13,WY,Wyoming,Platte County,County,56031,"pharmacies in Platte County, WY",1
+14,WY,Wyoming,Sublette County,County,56035,"pharmacies in Sublette County, WY",1
+15,WY,Wyoming,Sweetwater County,County,56037,"pharmacies in Sweetwater County, WY",1
+16,WY,Wyoming,Teton County,County,56039,"pharmacies in Teton County, WY",1
+17,WY,Wyoming,Uinta County,County,56041,"pharmacies in Uinta County, WY",1
+18,WY,Wyoming,Washakie County,County,56043,"pharmacies in Washakie County, WY",1
+19,WY,Wyoming,Weston County,County,56045,"pharmacies in Weston County, WY",1

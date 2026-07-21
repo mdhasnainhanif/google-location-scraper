@@ -1,0 +1,23 @@
+locality_index,state_abbr,state_name,locality_name,designation,fips,query,county_record_count
+1,NM,New Mexico,Catron County,County,35003,"pharmacies in Catron County, NM",1
+2,NM,New Mexico,Chaves County,County,35005,"pharmacies in Chaves County, NM",1
+3,NM,New Mexico,Cibola County,County,35006,"pharmacies in Cibola County, NM",1
+4,NM,New Mexico,Colfax County,County,35007,"pharmacies in Colfax County, NM",1
+5,NM,New Mexico,Curry County,County,35009,"pharmacies in Curry County, NM",1
+6,NM,New Mexico,De Baca County,County,35011,"pharmacies in De Baca County, NM",1
+7,NM,New Mexico,DoÌ±a Ana County,County,35013,"pharmacies in DoÌ±a Ana County, NM",1
+8,NM,New Mexico,Eddy County,County,35015,"pharmacies in Eddy County, NM",1
+9,NM,New Mexico,Guadalupe County,County,35019,"pharmacies in Guadalupe County, NM",1
+10,NM,New Mexico,Harding County,County,35021,"pharmacies in Harding County, NM",1
+11,NM,New Mexico,Hidalgo County,County,35023,"pharmacies in Hidalgo County, NM",1
+12,NM,New Mexico,Lea County,County,35025,"pharmacies in Lea County, NM",1
+13,NM,New Mexico,Los Alamos County,County,35028,"pharmacies in Los Alamos County, NM",1
+14,NM,New Mexico,Luna County,County,35029,"pharmacies in Luna County, NM",1
+15,NM,New Mexico,Quay County,County,35037,"pharmacies in Quay County, NM",1
+16,NM,New Mexico,Roosevelt County,County,35041,"pharmacies in Roosevelt County, NM",1
+17,NM,New Mexico,Santa Fe County,County,35049,"pharmacies in Santa Fe County, NM",1
+18,NM,New Mexico,Sierra County,County,35051,"pharmacies in Sierra County, NM",1
+19,NM,New Mexico,Socorro County,County,35053,"pharmacies in Socorro County, NM",1
+20,NM,New Mexico,Torrance County,County,35057,"pharmacies in Torrance County, NM",1
+21,NM,New Mexico,Union County,County,35059,"pharmacies in Union County, NM",1
+22,NM,New Mexico,Valencia County,County,35061,"pharmacies in Valencia County, NM",1

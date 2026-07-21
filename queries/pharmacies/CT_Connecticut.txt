@@ -1,0 +1,532 @@
+pharmacies in 06001, CT
+drug store in 06001, CT
+pharmacies in 06002, CT
+drug store in 06002, CT
+pharmacies in 06010, CT
+drug store in 06010, CT
+pharmacies in 06013, CT
+drug store in 06013, CT
+pharmacies in 06016, CT
+drug store in 06016, CT
+pharmacies in 06018, CT
+drug store in 06018, CT
+pharmacies in 06019, CT
+drug store in 06019, CT
+pharmacies in 06020, CT
+drug store in 06020, CT
+pharmacies in 06021, CT
+drug store in 06021, CT
+pharmacies in 06022, CT
+drug store in 06022, CT
+pharmacies in 06023, CT
+drug store in 06023, CT
+pharmacies in 06024, CT
+drug store in 06024, CT
+pharmacies in 06026, CT
+drug store in 06026, CT
+pharmacies in 06027, CT
+drug store in 06027, CT
+pharmacies in 06029, CT
+drug store in 06029, CT
+pharmacies in 06031, CT
+drug store in 06031, CT
+pharmacies in 06032, CT
+drug store in 06032, CT
+pharmacies in 06033, CT
+drug store in 06033, CT
+pharmacies in 06035, CT
+drug store in 06035, CT
+pharmacies in 06037, CT
+drug store in 06037, CT
+pharmacies in 06039, CT
+drug store in 06039, CT
+pharmacies in 06040, CT
+drug store in 06040, CT
+pharmacies in 06043, CT
+drug store in 06043, CT
+pharmacies in 06051, CT
+drug store in 06051, CT
+pharmacies in 06052, CT
+drug store in 06052, CT
+pharmacies in 06053, CT
+drug store in 06053, CT
+pharmacies in 06057, CT
+drug store in 06057, CT
+pharmacies in 06058, CT
+drug store in 06058, CT
+pharmacies in 06059, CT
+drug store in 06059, CT
+pharmacies in 06060, CT
+drug store in 06060, CT
+pharmacies in 06062, CT
+drug store in 06062, CT
+pharmacies in 06063, CT
+drug store in 06063, CT
+pharmacies in 06065, CT
+drug store in 06065, CT
+pharmacies in 06066, CT
+drug store in 06066, CT
+pharmacies in 06067, CT
+drug store in 06067, CT
+pharmacies in 06068, CT
+drug store in 06068, CT
+pharmacies in 06069, CT
+drug store in 06069, CT
+pharmacies in 06070, CT
+drug store in 06070, CT
+pharmacies in 06071, CT
+drug store in 06071, CT
+pharmacies in 06073, CT
+drug store in 06073, CT
+pharmacies in 06074, CT
+drug store in 06074, CT
+pharmacies in 06076, CT
+drug store in 06076, CT
+pharmacies in 06078, CT
+drug store in 06078, CT
+pharmacies in 06081, CT
+drug store in 06081, CT
+pharmacies in 06082, CT
+drug store in 06082, CT
+pharmacies in 06084, CT
+drug store in 06084, CT
+pharmacies in 06085, CT
+drug store in 06085, CT
+pharmacies in 06088, CT
+drug store in 06088, CT
+pharmacies in 06089, CT
+drug store in 06089, CT
+pharmacies in 06090, CT
+drug store in 06090, CT
+pharmacies in 06091, CT
+drug store in 06091, CT
+pharmacies in 06092, CT
+drug store in 06092, CT
+pharmacies in 06093, CT
+drug store in 06093, CT
+pharmacies in 06095, CT
+drug store in 06095, CT
+pharmacies in 06096, CT
+drug store in 06096, CT
+pharmacies in 06098, CT
+drug store in 06098, CT
+pharmacies in 06103, CT
+drug store in 06103, CT
+pharmacies in 06105, CT
+drug store in 06105, CT
+pharmacies in 06106, CT
+drug store in 06106, CT
+pharmacies in 06107, CT
+drug store in 06107, CT
+pharmacies in 06108, CT
+drug store in 06108, CT
+pharmacies in 06109, CT
+drug store in 06109, CT
+pharmacies in 06110, CT
+drug store in 06110, CT
+pharmacies in 06111, CT
+drug store in 06111, CT
+pharmacies in 06112, CT
+drug store in 06112, CT
+pharmacies in 06114, CT
+drug store in 06114, CT
+pharmacies in 06117, CT
+drug store in 06117, CT
+pharmacies in 06118, CT
+drug store in 06118, CT
+pharmacies in 06119, CT
+drug store in 06119, CT
+pharmacies in 06120, CT
+drug store in 06120, CT
+pharmacies in 06226, CT
+drug store in 06226, CT
+pharmacies in 06231, CT
+drug store in 06231, CT
+pharmacies in 06232, CT
+drug store in 06232, CT
+pharmacies in 06234, CT
+drug store in 06234, CT
+pharmacies in 06235, CT
+drug store in 06235, CT
+pharmacies in 06237, CT
+drug store in 06237, CT
+pharmacies in 06238, CT
+drug store in 06238, CT
+pharmacies in 06239, CT
+drug store in 06239, CT
+pharmacies in 06241, CT
+drug store in 06241, CT
+pharmacies in 06242, CT
+drug store in 06242, CT
+pharmacies in 06247, CT
+drug store in 06247, CT
+pharmacies in 06248, CT
+drug store in 06248, CT
+pharmacies in 06249, CT
+drug store in 06249, CT
+pharmacies in 06250, CT
+drug store in 06250, CT
+pharmacies in 06254, CT
+drug store in 06254, CT
+pharmacies in 06255, CT
+drug store in 06255, CT
+pharmacies in 06256, CT
+drug store in 06256, CT
+pharmacies in 06259, CT
+drug store in 06259, CT
+pharmacies in 06260, CT
+drug store in 06260, CT
+pharmacies in 06262, CT
+drug store in 06262, CT
+pharmacies in 06264, CT
+drug store in 06264, CT
+pharmacies in 06266, CT
+drug store in 06266, CT
+pharmacies in 06268, CT
+drug store in 06268, CT
+pharmacies in 06269, CT
+drug store in 06269, CT
+pharmacies in 06277, CT
+drug store in 06277, CT
+pharmacies in 06278, CT
+drug store in 06278, CT
+pharmacies in 06279, CT
+drug store in 06279, CT
+pharmacies in 06280, CT
+drug store in 06280, CT
+pharmacies in 06281, CT
+drug store in 06281, CT
+pharmacies in 06282, CT
+drug store in 06282, CT
+pharmacies in 06320, CT
+drug store in 06320, CT
+pharmacies in 06330, CT
+drug store in 06330, CT
+pharmacies in 06331, CT
+drug store in 06331, CT
+pharmacies in 06333, CT
+drug store in 06333, CT
+pharmacies in 06334, CT
+drug store in 06334, CT
+pharmacies in 06335, CT
+drug store in 06335, CT
+pharmacies in 06336, CT
+drug store in 06336, CT
+pharmacies in 06339, CT
+drug store in 06339, CT
+pharmacies in 06340, CT
+drug store in 06340, CT
+pharmacies in 06351, CT
+drug store in 06351, CT
+pharmacies in 06354, CT
+drug store in 06354, CT
+pharmacies in 06355, CT
+drug store in 06355, CT
+pharmacies in 06357, CT
+drug store in 06357, CT
+pharmacies in 06359, CT
+drug store in 06359, CT
+pharmacies in 06360, CT
+drug store in 06360, CT
+pharmacies in 06365, CT
+drug store in 06365, CT
+pharmacies in 06370, CT
+drug store in 06370, CT
+pharmacies in 06371, CT
+drug store in 06371, CT
+pharmacies in 06373, CT
+drug store in 06373, CT
+pharmacies in 06374, CT
+drug store in 06374, CT
+pharmacies in 06375, CT
+drug store in 06375, CT
+pharmacies in 06376, CT
+drug store in 06376, CT
+pharmacies in 06377, CT
+drug store in 06377, CT
+pharmacies in 06378, CT
+drug store in 06378, CT
+pharmacies in 06379, CT
+drug store in 06379, CT
+pharmacies in 06380, CT
+drug store in 06380, CT
+pharmacies in 06382, CT
+drug store in 06382, CT
+pharmacies in 06384, CT
+drug store in 06384, CT
+pharmacies in 06385, CT
+drug store in 06385, CT
+pharmacies in 06401, CT
+drug store in 06401, CT
+pharmacies in 06403, CT
+drug store in 06403, CT
+pharmacies in 06405, CT
+drug store in 06405, CT
+pharmacies in 06409, CT
+drug store in 06409, CT
+pharmacies in 06410, CT
+drug store in 06410, CT
+pharmacies in 06412, CT
+drug store in 06412, CT
+pharmacies in 06413, CT
+drug store in 06413, CT
+pharmacies in 06415, CT
+drug store in 06415, CT
+pharmacies in 06416, CT
+drug store in 06416, CT
+pharmacies in 06417, CT
+drug store in 06417, CT
+pharmacies in 06418, CT
+drug store in 06418, CT
+pharmacies in 06419, CT
+drug store in 06419, CT
+pharmacies in 06420, CT
+drug store in 06420, CT
+pharmacies in 06422, CT
+drug store in 06422, CT
+pharmacies in 06423, CT
+drug store in 06423, CT
+pharmacies in 06424, CT
+drug store in 06424, CT
+pharmacies in 06426, CT
+drug store in 06426, CT
+pharmacies in 06430, CT
+drug store in 06430, CT
+pharmacies in 06432, CT
+drug store in 06432, CT
+pharmacies in 06437, CT
+drug store in 06437, CT
+pharmacies in 06438, CT
+drug store in 06438, CT
+pharmacies in 06441, CT
+drug store in 06441, CT
+pharmacies in 06442, CT
+drug store in 06442, CT
+pharmacies in 06443, CT
+drug store in 06443, CT
+pharmacies in 06447, CT
+drug store in 06447, CT
+pharmacies in 06450, CT
+drug store in 06450, CT
+pharmacies in 06451, CT
+drug store in 06451, CT
+pharmacies in 06455, CT
+drug store in 06455, CT
+pharmacies in 06457, CT
+drug store in 06457, CT
+pharmacies in 06460, CT
+drug store in 06460, CT
+pharmacies in 06468, CT
+drug store in 06468, CT
+pharmacies in 06469, CT
+drug store in 06469, CT
+pharmacies in 06470, CT
+drug store in 06470, CT
+pharmacies in 06471, CT
+drug store in 06471, CT
+pharmacies in 06472, CT
+drug store in 06472, CT
+pharmacies in 06473, CT
+drug store in 06473, CT
+pharmacies in 06475, CT
+drug store in 06475, CT
+pharmacies in 06477, CT
+drug store in 06477, CT
+pharmacies in 06478, CT
+drug store in 06478, CT
+pharmacies in 06479, CT
+drug store in 06479, CT
+pharmacies in 06480, CT
+drug store in 06480, CT
+pharmacies in 06481, CT
+drug store in 06481, CT
+pharmacies in 06482, CT
+drug store in 06482, CT
+pharmacies in 06483, CT
+drug store in 06483, CT
+pharmacies in 06484, CT
+drug store in 06484, CT
+pharmacies in 06488, CT
+drug store in 06488, CT
+pharmacies in 06489, CT
+drug store in 06489, CT
+pharmacies in 06490, CT
+drug store in 06490, CT
+pharmacies in 06492, CT
+drug store in 06492, CT
+pharmacies in 06498, CT
+drug store in 06498, CT
+pharmacies in 06504, CT
+drug store in 06504, CT
+pharmacies in 06510, CT
+drug store in 06510, CT
+pharmacies in 06511, CT
+drug store in 06511, CT
+pharmacies in 06512, CT
+drug store in 06512, CT
+pharmacies in 06513, CT
+drug store in 06513, CT
+pharmacies in 06514, CT
+drug store in 06514, CT
+pharmacies in 06515, CT
+drug store in 06515, CT
+pharmacies in 06516, CT
+drug store in 06516, CT
+pharmacies in 06517, CT
+drug store in 06517, CT
+pharmacies in 06518, CT
+drug store in 06518, CT
+pharmacies in 06519, CT
+drug store in 06519, CT
+pharmacies in 06524, CT
+drug store in 06524, CT
+pharmacies in 06525, CT
+drug store in 06525, CT
+pharmacies in 06604, CT
+drug store in 06604, CT
+pharmacies in 06605, CT
+drug store in 06605, CT
+pharmacies in 06606, CT
+drug store in 06606, CT
+pharmacies in 06607, CT
+drug store in 06607, CT
+pharmacies in 06608, CT
+drug store in 06608, CT
+pharmacies in 06610, CT
+drug store in 06610, CT
+pharmacies in 06611, CT
+drug store in 06611, CT
+pharmacies in 06612, CT
+drug store in 06612, CT
+pharmacies in 06614, CT
+drug store in 06614, CT
+pharmacies in 06615, CT
+drug store in 06615, CT
+pharmacies in 06702, CT
+drug store in 06702, CT
+pharmacies in 06704, CT
+drug store in 06704, CT
+pharmacies in 06705, CT
+drug store in 06705, CT
+pharmacies in 06706, CT
+drug store in 06706, CT
+pharmacies in 06708, CT
+drug store in 06708, CT
+pharmacies in 06710, CT
+drug store in 06710, CT
+pharmacies in 06712, CT
+drug store in 06712, CT
+pharmacies in 06716, CT
+drug store in 06716, CT
+pharmacies in 06750, CT
+drug store in 06750, CT
+pharmacies in 06751, CT
+drug store in 06751, CT
+pharmacies in 06752, CT
+drug store in 06752, CT
+pharmacies in 06754, CT
+drug store in 06754, CT
+pharmacies in 06755, CT
+drug store in 06755, CT
+pharmacies in 06756, CT
+drug store in 06756, CT
+pharmacies in 06757, CT
+drug store in 06757, CT
+pharmacies in 06759, CT
+drug store in 06759, CT
+pharmacies in 06762, CT
+drug store in 06762, CT
+pharmacies in 06763, CT
+drug store in 06763, CT
+pharmacies in 06770, CT
+drug store in 06770, CT
+pharmacies in 06776, CT
+drug store in 06776, CT
+pharmacies in 06777, CT
+drug store in 06777, CT
+pharmacies in 06778, CT
+drug store in 06778, CT
+pharmacies in 06779, CT
+drug store in 06779, CT
+pharmacies in 06782, CT
+drug store in 06782, CT
+pharmacies in 06783, CT
+drug store in 06783, CT
+pharmacies in 06784, CT
+drug store in 06784, CT
+pharmacies in 06785, CT
+drug store in 06785, CT
+pharmacies in 06786, CT
+drug store in 06786, CT
+pharmacies in 06787, CT
+drug store in 06787, CT
+pharmacies in 06790, CT
+drug store in 06790, CT
+pharmacies in 06791, CT
+drug store in 06791, CT
+pharmacies in 06793, CT
+drug store in 06793, CT
+pharmacies in 06794, CT
+drug store in 06794, CT
+pharmacies in 06795, CT
+drug store in 06795, CT
+pharmacies in 06796, CT
+drug store in 06796, CT
+pharmacies in 06798, CT
+drug store in 06798, CT
+pharmacies in 06801, CT
+drug store in 06801, CT
+pharmacies in 06804, CT
+drug store in 06804, CT
+pharmacies in 06807, CT
+drug store in 06807, CT
+pharmacies in 06810, CT
+drug store in 06810, CT
+pharmacies in 06811, CT
+drug store in 06811, CT
+pharmacies in 06812, CT
+drug store in 06812, CT
+pharmacies in 06820, CT
+drug store in 06820, CT
+pharmacies in 06830, CT
+drug store in 06830, CT
+pharmacies in 06831, CT
+drug store in 06831, CT
+pharmacies in 06840, CT
+drug store in 06840, CT
+pharmacies in 06850, CT
+drug store in 06850, CT
+pharmacies in 06851, CT
+drug store in 06851, CT
+pharmacies in 06853, CT
+drug store in 06853, CT
+pharmacies in 06854, CT
+drug store in 06854, CT
+pharmacies in 06855, CT
+drug store in 06855, CT
+pharmacies in 06870, CT
+drug store in 06870, CT
+pharmacies in 06877, CT
+drug store in 06877, CT
+pharmacies in 06878, CT
+drug store in 06878, CT
+pharmacies in 06880, CT
+drug store in 06880, CT
+pharmacies in 06883, CT
+drug store in 06883, CT
+pharmacies in 06896, CT
+drug store in 06896, CT
+pharmacies in 06897, CT
+drug store in 06897, CT
+pharmacies in 06901, CT
+drug store in 06901, CT
+pharmacies in 06902, CT
+drug store in 06902, CT
+pharmacies in 06903, CT
+drug store in 06903, CT
+pharmacies in 06905, CT
+drug store in 06905, CT
+pharmacies in 06906, CT
+drug store in 06906, CT
+pharmacies in 06907, CT
+drug store in 06907, CT
