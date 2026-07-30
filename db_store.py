@@ -216,6 +216,100 @@ def print_status(conn: sqlite3.Connection) -> None:
         print(f"  {ds}: places={places}  progress={summary or '{}'}")
 
 
+def reset_dataset_progress(
+    conn: sqlite3.Connection,
+    dataset: str,
+    *,
+    reset_attempts: bool = True,
+) -> int:
+    """Mark all units for a dataset as pending so overnight re-scrapes them."""
+    if reset_attempts:
+        cur = conn.execute(
+            """
+            UPDATE scrape_progress
+            SET status='pending', attempts=0, last_error=NULL, updated_at=?
+            WHERE dataset=?
+            """,
+            (now(), dataset),
+        )
+    else:
+        cur = conn.execute(
+            """
+            UPDATE scrape_progress
+            SET status='pending', last_error=NULL, updated_at=?
+            WHERE dataset=?
+            """,
+            (now(), dataset),
+        )
+    conn.commit()
+    return cur.rowcount
+
+
+def print_final_summary(conn: sqlite3.Connection, started_at: str | None = None) -> None:
+    """Print end-of-run coverage report."""
+    print("")
+    print("=" * 58)
+    print("FINAL OVERNIGHT SUMMARY")
+    print("=" * 58)
+    failed_states: list[str] = []
+    for ds, label in (
+        ("pharmacies", "Pharmacy"),
+        ("police_stations", "Police"),
+        ("volunteer_centers", "Volunteer"),
+    ):
+        places = conn.execute(
+            "SELECT COUNT(*) FROM places WHERE dataset=?", (ds,)
+        ).fetchone()[0]
+        ok = conn.execute(
+            "SELECT COALESCE(SUM(clean_rows),0), COALESCE(SUM(raw_rows),0) "
+            "FROM scrape_progress WHERE dataset=? AND status='ok'",
+            (ds,),
+        ).fetchone()
+        clean_sum, raw_sum = int(ok[0] or 0), int(ok[1] or 0)
+        dupes = max(0, raw_sum - clean_sum)
+        n_ok = conn.execute(
+            "SELECT COUNT(*) FROM scrape_progress WHERE dataset=? AND status='ok'",
+            (ds,),
+        ).fetchone()[0]
+        n_fail = conn.execute(
+            "SELECT COUNT(*) FROM scrape_progress WHERE dataset=? AND status='failed'",
+            (ds,),
+        ).fetchone()[0]
+        fails = conn.execute(
+            "SELECT state_abbr FROM scrape_progress WHERE dataset=? AND status='failed'",
+            (ds,),
+        ).fetchall()
+        for (st,) in fails:
+            failed_states.append(f"{ds}/{st}")
+        print("")
+        print(label)
+        print("-" * len(label))
+        print(f"Total Places (raw sum):   {raw_sum}")
+        print(f"Unique Places (DB):       {places}")
+        print(f"Unique Places (clean sum):{clean_sum}")
+        print(f"Duplicates Removed:       {dupes}")
+        print(f"States OK / Failed:       {n_ok} / {n_fail}")
+    print("")
+    print("Failed Counties/States")
+    print("----------------------")
+    if failed_states:
+        for item in failed_states:
+            print(f"  {item}")
+    else:
+        print("  (none)")
+    total_units = conn.execute("SELECT COUNT(*) FROM scrape_progress").fetchone()[0]
+    ok_units = conn.execute(
+        "SELECT COUNT(*) FROM scrape_progress WHERE status='ok'"
+    ).fetchone()[0]
+    rate = (100.0 * ok_units / total_units) if total_units else 0.0
+    print("")
+    print(f"Success Rate: {rate:.1f}% ({ok_units}/{total_units} units)")
+    if started_at:
+        print(f"Started At:   {started_at}")
+    print(f"Finished At:  {now()}")
+    print("=" * 58)
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--db", default=str(DEFAULT_DB))
@@ -237,6 +331,17 @@ def main() -> int:
 
     sub.add_parser("status")
     sub.add_parser("checkpoint")
+
+    p_reset = sub.add_parser("reset-dataset")
+    p_reset.add_argument("--dataset", required=True)
+    p_reset.add_argument(
+        "--keep-attempts",
+        action="store_true",
+        help="Do not zero attempt counters",
+    )
+
+    p_sum = sub.add_parser("final-summary")
+    p_sum.add_argument("--started-at", default=None)
 
     args = parser.parse_args()
     conn = connect(Path(args.db))
@@ -265,6 +370,18 @@ def main() -> int:
     if args.cmd == "checkpoint":
         sync_checkpoint(conn)
         print(f"Wrote {CHECKPOINT}")
+        return 0
+
+    if args.cmd == "reset-dataset":
+        n = reset_dataset_progress(
+            conn, args.dataset, reset_attempts=not args.keep_attempts
+        )
+        sync_checkpoint(conn)
+        print(f"Reset {n} progress rows for {args.dataset} -> pending")
+        return 0
+
+    if args.cmd == "final-summary":
+        print_final_summary(conn, args.started_at)
         return 0
 
     return 1
