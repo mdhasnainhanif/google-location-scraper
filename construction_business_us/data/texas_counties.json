@@ -1,0 +1,2034 @@
+[
+  {
+    "name": "Anderson",
+    "full_name": "Anderson County",
+    "fips": "48001",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Andrews",
+    "full_name": "Andrews County",
+    "fips": "48003",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Angelina",
+    "full_name": "Angelina County",
+    "fips": "48005",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Aransas",
+    "full_name": "Aransas County",
+    "fips": "48007",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Archer",
+    "full_name": "Archer County",
+    "fips": "48009",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Armstrong",
+    "full_name": "Armstrong County",
+    "fips": "48011",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Atascosa",
+    "full_name": "Atascosa County",
+    "fips": "48013",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Austin",
+    "full_name": "Austin County",
+    "fips": "48015",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bailey",
+    "full_name": "Bailey County",
+    "fips": "48017",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bandera",
+    "full_name": "Bandera County",
+    "fips": "48019",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bastrop",
+    "full_name": "Bastrop County",
+    "fips": "48021",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Baylor",
+    "full_name": "Baylor County",
+    "fips": "48023",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bee",
+    "full_name": "Bee County",
+    "fips": "48025",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bell",
+    "full_name": "Bell County",
+    "fips": "48027",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bexar",
+    "full_name": "Bexar County",
+    "fips": "48029",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Blanco",
+    "full_name": "Blanco County",
+    "fips": "48031",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Borden",
+    "full_name": "Borden County",
+    "fips": "48033",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bosque",
+    "full_name": "Bosque County",
+    "fips": "48035",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Bowie",
+    "full_name": "Bowie County",
+    "fips": "48037",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Brazoria",
+    "full_name": "Brazoria County",
+    "fips": "48039",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Brazos",
+    "full_name": "Brazos County",
+    "fips": "48041",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Brewster",
+    "full_name": "Brewster County",
+    "fips": "48043",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Briscoe",
+    "full_name": "Briscoe County",
+    "fips": "48045",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Brooks",
+    "full_name": "Brooks County",
+    "fips": "48047",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Brown",
+    "full_name": "Brown County",
+    "fips": "48049",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Burleson",
+    "full_name": "Burleson County",
+    "fips": "48051",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Burnet",
+    "full_name": "Burnet County",
+    "fips": "48053",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Caldwell",
+    "full_name": "Caldwell County",
+    "fips": "48055",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Calhoun",
+    "full_name": "Calhoun County",
+    "fips": "48057",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Callahan",
+    "full_name": "Callahan County",
+    "fips": "48059",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Cameron",
+    "full_name": "Cameron County",
+    "fips": "48061",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Camp",
+    "full_name": "Camp County",
+    "fips": "48063",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Carson",
+    "full_name": "Carson County",
+    "fips": "48065",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Cass",
+    "full_name": "Cass County",
+    "fips": "48067",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Castro",
+    "full_name": "Castro County",
+    "fips": "48069",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Chambers",
+    "full_name": "Chambers County",
+    "fips": "48071",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Cherokee",
+    "full_name": "Cherokee County",
+    "fips": "48073",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Childress",
+    "full_name": "Childress County",
+    "fips": "48075",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Clay",
+    "full_name": "Clay County",
+    "fips": "48077",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Cochran",
+    "full_name": "Cochran County",
+    "fips": "48079",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Coke",
+    "full_name": "Coke County",
+    "fips": "48081",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Coleman",
+    "full_name": "Coleman County",
+    "fips": "48083",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Collin",
+    "full_name": "Collin County",
+    "fips": "48085",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Collingsworth",
+    "full_name": "Collingsworth County",
+    "fips": "48087",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Colorado",
+    "full_name": "Colorado County",
+    "fips": "48089",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Comal",
+    "full_name": "Comal County",
+    "fips": "48091",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Comanche",
+    "full_name": "Comanche County",
+    "fips": "48093",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Concho",
+    "full_name": "Concho County",
+    "fips": "48095",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Cooke",
+    "full_name": "Cooke County",
+    "fips": "48097",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Coryell",
+    "full_name": "Coryell County",
+    "fips": "48099",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Cottle",
+    "full_name": "Cottle County",
+    "fips": "48101",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Crane",
+    "full_name": "Crane County",
+    "fips": "48103",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Crockett",
+    "full_name": "Crockett County",
+    "fips": "48105",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Crosby",
+    "full_name": "Crosby County",
+    "fips": "48107",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Culberson",
+    "full_name": "Culberson County",
+    "fips": "48109",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Dallam",
+    "full_name": "Dallam County",
+    "fips": "48111",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Dallas",
+    "full_name": "Dallas County",
+    "fips": "48113",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Dawson",
+    "full_name": "Dawson County",
+    "fips": "48115",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "DeWitt",
+    "full_name": "DeWitt County",
+    "fips": "48123",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Deaf Smith",
+    "full_name": "Deaf Smith County",
+    "fips": "48117",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Delta",
+    "full_name": "Delta County",
+    "fips": "48119",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Denton",
+    "full_name": "Denton County",
+    "fips": "48121",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Dickens",
+    "full_name": "Dickens County",
+    "fips": "48125",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Dimmit",
+    "full_name": "Dimmit County",
+    "fips": "48127",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Donley",
+    "full_name": "Donley County",
+    "fips": "48129",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Duval",
+    "full_name": "Duval County",
+    "fips": "48131",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Eastland",
+    "full_name": "Eastland County",
+    "fips": "48133",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Ector",
+    "full_name": "Ector County",
+    "fips": "48135",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Edwards",
+    "full_name": "Edwards County",
+    "fips": "48137",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "El Paso",
+    "full_name": "El Paso County",
+    "fips": "48141",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Ellis",
+    "full_name": "Ellis County",
+    "fips": "48139",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Erath",
+    "full_name": "Erath County",
+    "fips": "48143",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Falls",
+    "full_name": "Falls County",
+    "fips": "48145",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Fannin",
+    "full_name": "Fannin County",
+    "fips": "48147",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Fayette",
+    "full_name": "Fayette County",
+    "fips": "48149",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Fisher",
+    "full_name": "Fisher County",
+    "fips": "48151",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Floyd",
+    "full_name": "Floyd County",
+    "fips": "48153",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Foard",
+    "full_name": "Foard County",
+    "fips": "48155",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Fort Bend",
+    "full_name": "Fort Bend County",
+    "fips": "48157",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Franklin",
+    "full_name": "Franklin County",
+    "fips": "48159",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Freestone",
+    "full_name": "Freestone County",
+    "fips": "48161",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Frio",
+    "full_name": "Frio County",
+    "fips": "48163",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Gaines",
+    "full_name": "Gaines County",
+    "fips": "48165",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Galveston",
+    "full_name": "Galveston County",
+    "fips": "48167",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Garza",
+    "full_name": "Garza County",
+    "fips": "48169",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Gillespie",
+    "full_name": "Gillespie County",
+    "fips": "48171",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Glasscock",
+    "full_name": "Glasscock County",
+    "fips": "48173",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Goliad",
+    "full_name": "Goliad County",
+    "fips": "48175",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Gonzales",
+    "full_name": "Gonzales County",
+    "fips": "48177",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Gray",
+    "full_name": "Gray County",
+    "fips": "48179",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Grayson",
+    "full_name": "Grayson County",
+    "fips": "48181",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Gregg",
+    "full_name": "Gregg County",
+    "fips": "48183",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Grimes",
+    "full_name": "Grimes County",
+    "fips": "48185",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Guadalupe",
+    "full_name": "Guadalupe County",
+    "fips": "48187",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hale",
+    "full_name": "Hale County",
+    "fips": "48189",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hall",
+    "full_name": "Hall County",
+    "fips": "48191",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hamilton",
+    "full_name": "Hamilton County",
+    "fips": "48193",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hansford",
+    "full_name": "Hansford County",
+    "fips": "48195",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hardeman",
+    "full_name": "Hardeman County",
+    "fips": "48197",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hardin",
+    "full_name": "Hardin County",
+    "fips": "48199",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Harris",
+    "full_name": "Harris County",
+    "fips": "48201",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Harrison",
+    "full_name": "Harrison County",
+    "fips": "48203",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hartley",
+    "full_name": "Hartley County",
+    "fips": "48205",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Haskell",
+    "full_name": "Haskell County",
+    "fips": "48207",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hays",
+    "full_name": "Hays County",
+    "fips": "48209",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hemphill",
+    "full_name": "Hemphill County",
+    "fips": "48211",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Henderson",
+    "full_name": "Henderson County",
+    "fips": "48213",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hidalgo",
+    "full_name": "Hidalgo County",
+    "fips": "48215",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hill",
+    "full_name": "Hill County",
+    "fips": "48217",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hockley",
+    "full_name": "Hockley County",
+    "fips": "48219",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hood",
+    "full_name": "Hood County",
+    "fips": "48221",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hopkins",
+    "full_name": "Hopkins County",
+    "fips": "48223",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Houston",
+    "full_name": "Houston County",
+    "fips": "48225",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Howard",
+    "full_name": "Howard County",
+    "fips": "48227",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hudspeth",
+    "full_name": "Hudspeth County",
+    "fips": "48229",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hunt",
+    "full_name": "Hunt County",
+    "fips": "48231",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Hutchinson",
+    "full_name": "Hutchinson County",
+    "fips": "48233",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Irion",
+    "full_name": "Irion County",
+    "fips": "48235",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jack",
+    "full_name": "Jack County",
+    "fips": "48237",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jackson",
+    "full_name": "Jackson County",
+    "fips": "48239",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jasper",
+    "full_name": "Jasper County",
+    "fips": "48241",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jeff Davis",
+    "full_name": "Jeff Davis County",
+    "fips": "48243",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jefferson",
+    "full_name": "Jefferson County",
+    "fips": "48245",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jim Hogg",
+    "full_name": "Jim Hogg County",
+    "fips": "48247",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jim Wells",
+    "full_name": "Jim Wells County",
+    "fips": "48249",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Johnson",
+    "full_name": "Johnson County",
+    "fips": "48251",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Jones",
+    "full_name": "Jones County",
+    "fips": "48253",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Karnes",
+    "full_name": "Karnes County",
+    "fips": "48255",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kaufman",
+    "full_name": "Kaufman County",
+    "fips": "48257",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kendall",
+    "full_name": "Kendall County",
+    "fips": "48259",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kenedy",
+    "full_name": "Kenedy County",
+    "fips": "48261",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kent",
+    "full_name": "Kent County",
+    "fips": "48263",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kerr",
+    "full_name": "Kerr County",
+    "fips": "48265",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kimble",
+    "full_name": "Kimble County",
+    "fips": "48267",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "King",
+    "full_name": "King County",
+    "fips": "48269",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kinney",
+    "full_name": "Kinney County",
+    "fips": "48271",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Kleberg",
+    "full_name": "Kleberg County",
+    "fips": "48273",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Knox",
+    "full_name": "Knox County",
+    "fips": "48275",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "La Salle",
+    "full_name": "La Salle County",
+    "fips": "48283",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lamar",
+    "full_name": "Lamar County",
+    "fips": "48277",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lamb",
+    "full_name": "Lamb County",
+    "fips": "48279",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lampasas",
+    "full_name": "Lampasas County",
+    "fips": "48281",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lavaca",
+    "full_name": "Lavaca County",
+    "fips": "48285",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lee",
+    "full_name": "Lee County",
+    "fips": "48287",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Leon",
+    "full_name": "Leon County",
+    "fips": "48289",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Liberty",
+    "full_name": "Liberty County",
+    "fips": "48291",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Limestone",
+    "full_name": "Limestone County",
+    "fips": "48293",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lipscomb",
+    "full_name": "Lipscomb County",
+    "fips": "48295",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Live Oak",
+    "full_name": "Live Oak County",
+    "fips": "48297",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Llano",
+    "full_name": "Llano County",
+    "fips": "48299",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Loving",
+    "full_name": "Loving County",
+    "fips": "48301",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lubbock",
+    "full_name": "Lubbock County",
+    "fips": "48303",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Lynn",
+    "full_name": "Lynn County",
+    "fips": "48305",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Madison",
+    "full_name": "Madison County",
+    "fips": "48313",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Marion",
+    "full_name": "Marion County",
+    "fips": "48315",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Martin",
+    "full_name": "Martin County",
+    "fips": "48317",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Mason",
+    "full_name": "Mason County",
+    "fips": "48319",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Matagorda",
+    "full_name": "Matagorda County",
+    "fips": "48321",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Maverick",
+    "full_name": "Maverick County",
+    "fips": "48323",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "McCulloch",
+    "full_name": "McCulloch County",
+    "fips": "48307",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "McLennan",
+    "full_name": "McLennan County",
+    "fips": "48309",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "McMullen",
+    "full_name": "McMullen County",
+    "fips": "48311",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Medina",
+    "full_name": "Medina County",
+    "fips": "48325",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Menard",
+    "full_name": "Menard County",
+    "fips": "48327",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Midland",
+    "full_name": "Midland County",
+    "fips": "48329",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Milam",
+    "full_name": "Milam County",
+    "fips": "48331",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Mills",
+    "full_name": "Mills County",
+    "fips": "48333",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Mitchell",
+    "full_name": "Mitchell County",
+    "fips": "48335",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Montague",
+    "full_name": "Montague County",
+    "fips": "48337",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Montgomery",
+    "full_name": "Montgomery County",
+    "fips": "48339",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Moore",
+    "full_name": "Moore County",
+    "fips": "48341",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Morris",
+    "full_name": "Morris County",
+    "fips": "48343",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Motley",
+    "full_name": "Motley County",
+    "fips": "48345",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Nacogdoches",
+    "full_name": "Nacogdoches County",
+    "fips": "48347",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Navarro",
+    "full_name": "Navarro County",
+    "fips": "48349",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Newton",
+    "full_name": "Newton County",
+    "fips": "48351",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Nolan",
+    "full_name": "Nolan County",
+    "fips": "48353",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Nueces",
+    "full_name": "Nueces County",
+    "fips": "48355",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Ochiltree",
+    "full_name": "Ochiltree County",
+    "fips": "48357",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Oldham",
+    "full_name": "Oldham County",
+    "fips": "48359",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Orange",
+    "full_name": "Orange County",
+    "fips": "48361",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Palo Pinto",
+    "full_name": "Palo Pinto County",
+    "fips": "48363",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Panola",
+    "full_name": "Panola County",
+    "fips": "48365",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Parker",
+    "full_name": "Parker County",
+    "fips": "48367",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Parmer",
+    "full_name": "Parmer County",
+    "fips": "48369",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Pecos",
+    "full_name": "Pecos County",
+    "fips": "48371",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Polk",
+    "full_name": "Polk County",
+    "fips": "48373",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Potter",
+    "full_name": "Potter County",
+    "fips": "48375",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Presidio",
+    "full_name": "Presidio County",
+    "fips": "48377",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Rains",
+    "full_name": "Rains County",
+    "fips": "48379",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Randall",
+    "full_name": "Randall County",
+    "fips": "48381",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Reagan",
+    "full_name": "Reagan County",
+    "fips": "48383",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Real",
+    "full_name": "Real County",
+    "fips": "48385",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Red River",
+    "full_name": "Red River County",
+    "fips": "48387",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Reeves",
+    "full_name": "Reeves County",
+    "fips": "48389",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Refugio",
+    "full_name": "Refugio County",
+    "fips": "48391",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Roberts",
+    "full_name": "Roberts County",
+    "fips": "48393",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Robertson",
+    "full_name": "Robertson County",
+    "fips": "48395",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Rockwall",
+    "full_name": "Rockwall County",
+    "fips": "48397",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Runnels",
+    "full_name": "Runnels County",
+    "fips": "48399",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Rusk",
+    "full_name": "Rusk County",
+    "fips": "48401",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Sabine",
+    "full_name": "Sabine County",
+    "fips": "48403",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "San Augustine",
+    "full_name": "San Augustine County",
+    "fips": "48405",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "San Jacinto",
+    "full_name": "San Jacinto County",
+    "fips": "48407",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "San Patricio",
+    "full_name": "San Patricio County",
+    "fips": "48409",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "San Saba",
+    "full_name": "San Saba County",
+    "fips": "48411",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Schleicher",
+    "full_name": "Schleicher County",
+    "fips": "48413",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Scurry",
+    "full_name": "Scurry County",
+    "fips": "48415",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Shackelford",
+    "full_name": "Shackelford County",
+    "fips": "48417",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Shelby",
+    "full_name": "Shelby County",
+    "fips": "48419",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Sherman",
+    "full_name": "Sherman County",
+    "fips": "48421",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Smith",
+    "full_name": "Smith County",
+    "fips": "48423",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Somervell",
+    "full_name": "Somervell County",
+    "fips": "48425",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Starr",
+    "full_name": "Starr County",
+    "fips": "48427",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Stephens",
+    "full_name": "Stephens County",
+    "fips": "48429",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Sterling",
+    "full_name": "Sterling County",
+    "fips": "48431",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Stonewall",
+    "full_name": "Stonewall County",
+    "fips": "48433",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Sutton",
+    "full_name": "Sutton County",
+    "fips": "48435",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Swisher",
+    "full_name": "Swisher County",
+    "fips": "48437",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Tarrant",
+    "full_name": "Tarrant County",
+    "fips": "48439",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Taylor",
+    "full_name": "Taylor County",
+    "fips": "48441",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Terrell",
+    "full_name": "Terrell County",
+    "fips": "48443",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Terry",
+    "full_name": "Terry County",
+    "fips": "48445",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Throckmorton",
+    "full_name": "Throckmorton County",
+    "fips": "48447",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Titus",
+    "full_name": "Titus County",
+    "fips": "48449",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Tom Green",
+    "full_name": "Tom Green County",
+    "fips": "48451",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Travis",
+    "full_name": "Travis County",
+    "fips": "48453",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Trinity",
+    "full_name": "Trinity County",
+    "fips": "48455",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Tyler",
+    "full_name": "Tyler County",
+    "fips": "48457",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Upshur",
+    "full_name": "Upshur County",
+    "fips": "48459",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Upton",
+    "full_name": "Upton County",
+    "fips": "48461",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Uvalde",
+    "full_name": "Uvalde County",
+    "fips": "48463",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Val Verde",
+    "full_name": "Val Verde County",
+    "fips": "48465",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Van Zandt",
+    "full_name": "Van Zandt County",
+    "fips": "48467",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Victoria",
+    "full_name": "Victoria County",
+    "fips": "48469",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Walker",
+    "full_name": "Walker County",
+    "fips": "48471",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Waller",
+    "full_name": "Waller County",
+    "fips": "48473",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Ward",
+    "full_name": "Ward County",
+    "fips": "48475",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Washington",
+    "full_name": "Washington County",
+    "fips": "48477",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Webb",
+    "full_name": "Webb County",
+    "fips": "48479",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Wharton",
+    "full_name": "Wharton County",
+    "fips": "48481",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Wheeler",
+    "full_name": "Wheeler County",
+    "fips": "48483",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Wichita",
+    "full_name": "Wichita County",
+    "fips": "48485",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Wilbarger",
+    "full_name": "Wilbarger County",
+    "fips": "48487",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Willacy",
+    "full_name": "Willacy County",
+    "fips": "48489",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Williamson",
+    "full_name": "Williamson County",
+    "fips": "48491",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Wilson",
+    "full_name": "Wilson County",
+    "fips": "48493",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Winkler",
+    "full_name": "Winkler County",
+    "fips": "48495",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Wise",
+    "full_name": "Wise County",
+    "fips": "48497",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Wood",
+    "full_name": "Wood County",
+    "fips": "48499",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Yoakum",
+    "full_name": "Yoakum County",
+    "fips": "48501",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Young",
+    "full_name": "Young County",
+    "fips": "48503",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Zapata",
+    "full_name": "Zapata County",
+    "fips": "48505",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  },
+  {
+    "name": "Zavala",
+    "full_name": "Zavala County",
+    "fips": "48507",
+    "state": "Texas",
+    "state_abbr": "TX",
+    "population": 0
+  }
+]

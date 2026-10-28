@@ -4,7 +4,7 @@ Set-Location $PSScriptRoot
 Write-Host "LIVE WATCH started. Ctrl+C stops watching only." -ForegroundColor Cyan
 while ($true) {
     $name = @(docker ps --format "{{.Names}}" 2>$null | Where-Object {
-        $_ -like "gmaps-pharm-*" -or $_ -like "gmaps-police-*" -or $_ -like "gmaps-vol-*"
+        $_ -like "gmaps-*" -and $_ -ne "gmaps-web"
     }) | Select-Object -First 1
     if ($name) {
         Write-Host ""

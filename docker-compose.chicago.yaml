@@ -1,0 +1,48 @@
+# Construction Business in US — Chicago IL metro (separate from Texas construction compose).
+#
+#   docker compose -f docker-compose.chicago.yaml build
+#   docker compose -f docker-compose.chicago.yaml up -d chicago-leads-0 chicago-leads-1 chicago-leads-2 chicago-leads-3 chicago-leads-4 chicago-leads-5 chicago-leads-6 chicago-leads-7
+#
+# Stops automatically when 50 verified-WhatsApp leads are saved (shared progress).
+
+x-chicago-base: &chicago-base
+  build:
+    context: .
+    dockerfile: construction_business_us/Dockerfile
+  image: construction-business-us:local
+  shm_size: "2gb"
+  init: true
+  volumes:
+    - ./output/construction_chicago_il:/app/output/construction_chicago_il
+    - ./construction_business_us/config_chicago_il.yaml:/app/construction_business_us/config_chicago_il.yaml:ro
+    - ./construction_business_us/data:/app/construction_business_us/data:ro
+    - ./output/construction_business_us/wa_check_browser_profile:/app/wa_verify_profile:ro
+  environment:
+    WHATSAPP_WEB_PROFILE_DIR: /app/wa_verify_profile
+  restart: "no"
+
+services:
+  chicago-leads-0:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "0", "--workers", "8"]
+  chicago-leads-1:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "1", "--workers", "8"]
+  chicago-leads-2:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "2", "--workers", "8"]
+  chicago-leads-3:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "3", "--workers", "8"]
+  chicago-leads-4:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "4", "--workers", "8"]
+  chicago-leads-5:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "5", "--workers", "8"]
+  chicago-leads-6:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "6", "--workers", "8"]
+  chicago-leads-7:
+    <<: *chicago-base
+    command: ["--config", "construction_business_us/config_chicago_il.yaml", "--worker-id", "7", "--workers", "8"]

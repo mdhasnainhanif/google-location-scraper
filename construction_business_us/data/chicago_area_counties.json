@@ -1,0 +1,9 @@
+[
+  {"name": "Cook", "full_name": "Cook County", "state": "Illinois", "state_abbr": "IL", "population": 5275541, "fips": "17031"},
+  {"name": "DuPage", "full_name": "DuPage County", "state": "Illinois", "state_abbr": "IL", "population": 932877, "fips": "17043"},
+  {"name": "Lake", "full_name": "Lake County", "state": "Illinois", "state_abbr": "IL", "population": 714342, "fips": "17097"},
+  {"name": "Will", "full_name": "Will County", "state": "Illinois", "state_abbr": "IL", "population": 696283, "fips": "17197"},
+  {"name": "Kane", "full_name": "Kane County", "state": "Illinois", "state_abbr": "IL", "population": 516522, "fips": "17089"},
+  {"name": "McHenry", "full_name": "McHenry County", "state": "Illinois", "state_abbr": "IL", "population": 310229, "fips": "17111"},
+  {"name": "Kendall", "full_name": "Kendall County", "state": "Illinois", "state_abbr": "IL", "population": 131869, "fips": "17093"}
+]

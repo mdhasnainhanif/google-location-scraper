@@ -1,0 +1,50 @@
+# Illinois — 10 Docker workers.
+
+x-illinois-base: &illinois-base
+  build:
+    context: .
+    dockerfile: construction_business_us/Dockerfile
+  image: construction-business-us:local
+  shm_size: "2gb"
+  init: true
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+  volumes:
+    - ./output/construction_illinois:/app/output/construction_illinois
+    - ./construction_business_us/config_illinois.yaml:/app/construction_business_us/config_illinois.yaml:ro
+    - ./construction_business_us/data:/app/construction_business_us/data:ro
+  environment:
+    PYTHONUNBUFFERED: "1"
+  restart: "no"
+
+services:
+  illinois-leads-0:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "0", "--workers", "10"]
+  illinois-leads-1:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "1", "--workers", "10"]
+  illinois-leads-2:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "2", "--workers", "10"]
+  illinois-leads-3:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "3", "--workers", "10"]
+  illinois-leads-4:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "4", "--workers", "10"]
+  illinois-leads-5:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "5", "--workers", "10"]
+  illinois-leads-6:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "6", "--workers", "10"]
+  illinois-leads-7:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "7", "--workers", "10"]
+  illinois-leads-8:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "8", "--workers", "10"]
+  illinois-leads-9:
+    <<: *illinois-base
+    command: ["--config", "construction_business_us/config_illinois.yaml", "--worker-id", "9", "--workers", "10"]

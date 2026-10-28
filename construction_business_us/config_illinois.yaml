@@ -1,0 +1,123 @@
+# Construction Business in US — Illinois (150 leads, no WhatsApp Web registration verify)
+
+CATEGORY_NAME: "Construction Business in US"
+
+COUNTRY: "US"
+
+TARGET_STATES:
+
+  - Illinois
+
+EXPORT_STATE: "Illinois"
+
+TOTAL_LEADS_TARGET: 150
+
+WORKERS: 10
+
+
+
+MIN_RATING: 0
+
+MIN_REVIEW_COUNT: 0
+
+SEARCH_KEYWORDS:
+
+  - construction company
+
+  - general contractor
+
+
+
+MAX_LEADS_PER_COUNTY_PASS1: 10
+
+MAX_LEADS_PER_COUNTY_PASS2: 25
+
+MAX_KEYWORD_SEARCHES_PER_COUNTY: 2
+
+
+
+MAPS_ACTION_DELAY_MIN_SEC: 0.03
+
+MAPS_ACTION_DELAY_MAX_SEC: 0.08
+
+MAPS_PAGE_TIMEOUT_MS: 15000
+
+WEBSITE_TIMEOUT_SEC: 3
+
+WEBSITE_FETCH_RETRIES: 1
+
+WEBSITE_WORKERS: 8
+
+SOCIAL_VALIDATE_WORKERS: 8
+
+SOCIAL_VALIDATE_TIMEOUT_SEC: 3
+
+MAX_RESULTS_PER_COUNTY_SEARCH: 12
+
+MAPS_SCROLL_ROUNDS: 1
+
+
+
+# Discover WA on website → social only; Phone Number column stays Maps phone. No wa.me registration verify.
+
+WHATSAPP_PHONE_FALLBACK: false
+
+WHATSAPP_SITE_SOCIAL_ONLY: true
+
+WHATSAPP_PLAYWRIGHT_SCAN: false
+
+WHATSAPP_MAX_CONTACT_PAGES: 0
+
+WHATSAPP_SOCIAL_FETCH: true
+
+REQUIRE_VERIFIED_WHATSAPP: false
+
+MANDATORY_WHATSAPP: false
+
+WHATSAPP_CHECKER_URL: "https://checknumber.ai/tools/WhatsApp-number-checker"
+
+
+
+COUNTIES_DATA_FILE: "construction_business_us/data/illinois_counties.json"
+
+OUTPUT_DIR: "output/construction_illinois"
+
+OUTPUT_CSV: "output/construction_illinois/illinois_leads.csv"
+
+OUTPUT_XLSX: "output/construction_illinois/illinois_leads.xlsx"
+
+PROGRESS_FILE: "output/construction_illinois/progress.json"
+
+LOG_FILE: "output/construction_illinois/scrape.log"
+
+
+
+OUTPUT_COLUMNS:
+
+  - Business Name
+
+  - Email
+
+  - Website
+
+  - WhatsApp Number
+
+  - Phone Number
+
+  - Facebook ID Link
+
+  - Instagram ID Link
+
+  - US State
+
+  - County Name
+
+
+
+HEADLESS: true
+
+USER_AGENTS:
+
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+
+

@@ -1,0 +1,44 @@
+# Construction Business in US — edit settings here only
+CATEGORY_NAME: "Construction Business in US"
+COUNTRY: "US"
+TARGET_STATES:
+  - Texas
+TOTAL_LEADS_TARGET: 70
+# Parallel Docker containers (each runs Playwright); shard counties by index % WORKERS
+WORKERS: 6
+MIN_RATING: 4.0
+MIN_REVIEW_COUNT: 5
+# Speed: fewer keywords per county (rotate still; increase list when you want wider coverage)
+SEARCH_KEYWORDS:
+  - construction company
+  - general contractor
+
+# County pass limits (first pass: spread across counties)
+MAX_LEADS_PER_COUNTY_PASS1: 2
+MAX_LEADS_PER_COUNTY_PASS2: 5
+
+# Scraping behavior
+MAPS_ACTION_DELAY_MIN_SEC: 0.2
+MAPS_ACTION_DELAY_MAX_SEC: 0.55
+WEBSITE_TIMEOUT_SEC: 4
+# After HTTP scan: Playwright visits site → FB → IG; if still empty, use Maps phone as WhatsApp dial
+WHATSAPP_PHONE_FALLBACK: true
+WEBSITE_WORKERS: 8
+SOCIAL_VALIDATE_WORKERS: 8
+MAX_RESULTS_PER_COUNTY_SEARCH: 5
+MAPS_SCROLL_ROUNDS: 2
+
+# Paths (relative to repo root)
+COUNTIES_DATA_FILE: "construction_business_us/data/texas_counties.json"
+OUTPUT_DIR: "output/construction_business_us"
+OUTPUT_CSV: "output/construction_business_us/texas_leads.csv"
+OUTPUT_XLSX: "output/construction_business_us/texas_leads.xlsx"
+PROGRESS_FILE: "output/construction_business_us/progress.json"
+LOG_FILE: "output/construction_business_us/scrape.log"
+
+# Browser
+HEADLESS: true
+USER_AGENTS:
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/121.0.0.0 Safari/537.36 Edg/121.0.0.0"
+  - "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"

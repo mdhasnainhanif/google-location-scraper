@@ -6,8 +6,8 @@ DB path default: gmaps-output/datasets.db
 
 Usage:
   python db_store.py init
-  python db_store.py import-csv --dataset pharmacies --state AK path/to/clean.csv
-  python db_store.py set-progress --dataset pharmacies --state AK --status ok --raw 100 --clean 80
+  python db_store.py import-csv --dataset my_dataset --state AK path/to/clean.csv
+  python db_store.py set-progress --dataset my_dataset --state AK --status ok --raw 100 --clean 80
   python db_store.py status
 """
 
@@ -204,7 +204,18 @@ def sync_checkpoint(conn: sqlite3.Connection, path: Path = CHECKPOINT) -> None:
 
 def print_status(conn: sqlite3.Connection) -> None:
     print("=== Progress by dataset ===")
-    for ds in ("pharmacies", "police_stations", "volunteer_centers"):
+    ds_rows = conn.execute(
+        """
+        SELECT dataset FROM scrape_progress
+        UNION
+        SELECT DISTINCT dataset FROM places
+        ORDER BY 1
+        """
+    ).fetchall()
+    if not ds_rows:
+        print("  (no datasets yet)")
+        return
+    for (ds,) in ds_rows:
         rows = conn.execute(
             "SELECT status, COUNT(*) FROM scrape_progress WHERE dataset=? GROUP BY status",
             (ds,),
@@ -252,11 +263,21 @@ def print_final_summary(conn: sqlite3.Connection, started_at: str | None = None)
     print("FINAL OVERNIGHT SUMMARY")
     print("=" * 58)
     failed_states: list[str] = []
-    for ds, label in (
-        ("pharmacies", "Pharmacy"),
-        ("police_stations", "Police"),
-        ("volunteer_centers", "Volunteer"),
-    ):
+    ds_rows = conn.execute(
+        """
+        SELECT dataset FROM scrape_progress
+        UNION
+        SELECT DISTINCT dataset FROM places
+        ORDER BY 1
+        """
+    ).fetchall()
+    if not ds_rows:
+        print("  (no datasets recorded)")
+        print("")
+        print("=" * 58)
+        return
+    for (ds,) in ds_rows:
+        label = ds.replace("_", " ").strip().title() or ds
         places = conn.execute(
             "SELECT COUNT(*) FROM places WHERE dataset=?", (ds,)
         ).fetchone()[0]

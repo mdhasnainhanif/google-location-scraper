@@ -1,0 +1,53 @@
+# Construction Business in US — Chicago metro (separate from Texas run)
+CATEGORY_NAME: "Construction Business in US"
+COUNTRY: "US"
+TARGET_STATES:
+  - Illinois
+EXPORT_STATE: "Illinois"
+TOTAL_LEADS_TARGET: 50
+WORKERS: 8
+
+MIN_RATING: 4.0
+MIN_REVIEW_COUNT: 5
+SEARCH_KEYWORDS:
+  - construction company
+  - general contractor
+
+MAX_LEADS_PER_COUNTY_PASS1: 4
+MAX_LEADS_PER_COUNTY_PASS2: 12
+
+MAPS_ACTION_DELAY_MIN_SEC: 0.25
+MAPS_ACTION_DELAY_MAX_SEC: 0.6
+WEBSITE_TIMEOUT_SEC: 6
+WEBSITE_WORKERS: 8
+SOCIAL_VALIDATE_WORKERS: 8
+MAX_RESULTS_PER_COUNTY_SEARCH: 8
+MAPS_SCROLL_ROUNDS: 3
+
+# WhatsApp: must be verified active — no unverified phone fallback
+WHATSAPP_PHONE_FALLBACK: false
+REQUIRE_VERIFIED_WHATSAPP: true
+MANDATORY_WHATSAPP: true
+WHATSAPP_CHECKER_URL: "https://checknumber.ai/tools/WhatsApp-number-checker"
+
+COUNTIES_DATA_FILE: "construction_business_us/data/chicago_area_counties.json"
+OUTPUT_DIR: "output/construction_chicago_il"
+OUTPUT_CSV: "output/construction_chicago_il/chicago_leads.csv"
+OUTPUT_XLSX: "output/construction_chicago_il/chicago_leads.xlsx"
+PROGRESS_FILE: "output/construction_chicago_il/progress.json"
+LOG_FILE: "output/construction_chicago_il/scrape.log"
+
+OUTPUT_COLUMNS:
+  - Business Name
+  - Email
+  - Website
+  - WhatsApp Number
+  - Phone Number
+  - Facebook ID Link
+  - Instagram ID Link
+  - US State
+  - County Name
+
+HEADLESS: true
+USER_AGENTS:
+  - "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"

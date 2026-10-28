@@ -13,13 +13,6 @@ from urllib.parse import unquote
 ROOT = Path(__file__).resolve().parent
 DEFAULT_DB = ROOT / "gmaps-output" / "datasets.db"
 
-LABEL = {
-    "pharmacies": "Pharmacy",
-    "police_stations": "Police",
-    "volunteer_centers": "Volunteer",
-}
-
-
 def parse_query_from_logs(text: str) -> str:
     # Look for google maps search URL fragments
     for line in reversed(text.splitlines()):
@@ -104,7 +97,7 @@ def board(
     print(county or "(starting / between queries)")
     print("")
     print("Current Category:")
-    print(LABEL.get(dataset, dataset or "(n/a)"))
+    print((dataset or "(n/a)").replace("_", " "))
     print("")
     print("Current Query:")
     print(q or "(waiting for scrape activity)")
@@ -116,7 +109,16 @@ def board(
     print("")
     print("Overall Progress")
     print("")
-    for ds, label in LABEL.items():
+    ds_rows = conn.execute(
+        """
+        SELECT dataset FROM scrape_progress
+        UNION
+        SELECT DISTINCT dataset FROM places
+        ORDER BY 1
+        """
+    ).fetchall()
+    for (ds,) in ds_rows:
+        label = ds.replace("_", " ").strip().title() or ds
         ok = conn.execute(
             "SELECT COUNT(*) FROM scrape_progress WHERE dataset=? AND status='ok'",
             (ds,),

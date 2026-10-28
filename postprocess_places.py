@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
 """
-Filter + Place-ID dedupe for scraped place CSVs (any dataset).
+Place-ID dedupe for scraped Google Maps CSVs (no category filtering).
 
 Usage:
-  python postprocess_places.py --dataset pharmacies gmaps-output/pharmacies-AK.csv
-  python postprocess_places.py --dataset police_stations raw.csv -o clean.csv
-  python postprocess_places.py --dataset volunteer_centers raw.csv --outdir cleaned
+  python postprocess_places.py --dataset my_dataset gmaps-output/my_dataset-AK.csv
+  python postprocess_places.py --dataset my_dataset raw.csv -o clean.csv
 """
 
 from __future__ import annotations
@@ -14,61 +13,6 @@ import argparse
 import csv
 import sys
 from pathlib import Path
-
-FILTERS: dict[str, dict] = {
-    "pharmacies": {
-        "exact": {"pharmacy", "drug store", "drugstore"},
-        "substrings": ("pharmacy", "drug store", "drugstore", "dispensary"),
-    },
-    "police_stations": {
-        "exact": {
-            "police department",
-            "police station",
-            "sheriff's office",
-            "sheriff office",
-            "state police department",
-            "police",
-        },
-        "substrings": (
-            "police",
-            "sheriff",
-            "constable",
-            "public safety",
-            "law enforcement",
-            "highway patrol",
-        ),
-    },
-    "volunteer_centers": {
-        # Broader: keep if category OR title matches
-        "exact": {
-            "non-profit organization",
-            "nonprofit organization",
-            "charity",
-            "community center",
-            "volunteer organization",
-        },
-        "substrings": (
-            "volunteer",
-            "red cross",
-            "emergency management",
-            "disaster",
-            "community center",
-            "nonprofit",
-            "non-profit",
-            "charity",
-            "humanitarian",
-            "relief",
-        ),
-        "title_substrings": (
-            "volunteer",
-            "red cross",
-            "emergency",
-            "disaster",
-            "community volunteer",
-            "coordination",
-        ),
-    },
-}
 
 CORE_FIELDS = [
     "input_id", "link", "title", "category", "address", "phone", "website",
@@ -91,23 +35,7 @@ def dedupe_key(row: dict[str, str]) -> str:
     return f"nameaddr:{title}|{address}"
 
 
-def keep_row(dataset: str, row: dict[str, str], keep_all: bool) -> bool:
-    if keep_all:
-        return True
-    cfg = FILTERS[dataset]
-    cat = (row.get("category") or "").strip().lower()
-    title = (row.get("title") or "").strip().lower()
-    if cat in cfg["exact"]:
-        return True
-    if any(s in cat for s in cfg["substrings"]):
-        return True
-    for s in cfg.get("title_substrings", ()):
-        if s in title:
-            return True
-    return False
-
-
-def process_file(src: Path, dst: Path, dataset: str, keep_all: bool) -> tuple[int, int, int]:
+def process_file(src: Path, dst: Path) -> tuple[int, int, int]:
     with src.open(newline="", encoding="utf-8-sig") as fh:
         reader = csv.DictReader(fh)
         if not reader.fieldnames:
@@ -127,8 +55,6 @@ def process_file(src: Path, dst: Path, dataset: str, keep_all: bool) -> tuple[in
     seen: set[str] = set()
     dups = 0
     for row in rows:
-        if not keep_row(dataset, row, keep_all):
-            continue
         key = dedupe_key(row)
         if key in seen:
             dups += 1
@@ -148,11 +74,14 @@ def process_file(src: Path, dst: Path, dataset: str, keep_all: bool) -> tuple[in
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--dataset", required=True, choices=list(FILTERS.keys()))
+    parser.add_argument(
+        "--dataset",
+        default="places",
+        help="Label for logs only (dedupe is category-agnostic)",
+    )
     parser.add_argument("inputs", nargs="+")
     parser.add_argument("-o", "--output")
     parser.add_argument("--outdir")
-    parser.add_argument("--keep-all-categories", action="store_true")
     args = parser.parse_args()
 
     paths: list[Path] = []
@@ -174,7 +103,7 @@ def main() -> int:
             dst = Path(args.outdir) / f"{src.stem}-clean.csv"
         else:
             dst = src.with_name(f"{src.stem}-clean.csv")
-        total, kept, dups = process_file(src, dst, args.dataset, args.keep_all_categories)
+        total, kept, dups = process_file(src, dst)
         print(f"{src.name}: {total} -> {kept} kept ({dups} dupes) => {dst}")
     return 0
 

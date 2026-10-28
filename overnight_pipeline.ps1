@@ -1,28 +1,36 @@
 # overnight_pipeline.ps1
-# Unattended overnight runner: Pharmacies -> Police Stations -> Volunteer Centers
+# Unattended overnight runner for configured datasets (see $datasets below).
 # Checkpointed in SQLite (gmaps-output/datasets.db) + pipeline_checkpoint.json
 #
 # Run in YOUR Windows PowerShell / double-click RUN_OVERNIGHT.bat
 # Does NOT need Cursor. Safe to re-run (skips completed states).
 
 param(
-    # Depth 10 is much faster than 20 (fewer place-detail jobs) while ZIP overlays keep coverage
     [int]$Depth = 10,
     [int]$Concurrency = 4,
     [string]$Inactivity = "5m",
     [int]$MaxAttempts = 3,
-    [int]$DeadlineHours = 18,
-    # One-time: regenerate expanded police/volunteer queries + reset those datasets to pending
-    [bool]$ExpandCoverage = $true,
-    # Pharmacies already known-good (ZIP/county complete) — do not force redo
-    [string[]]$PharmacySkipGood = @("AL", "AR", "AZ"),
-    # Pharmacies that MUST use ZIP force path even if a thin CSV exists
-    [string[]]$PharmacyForceRedo = @("AK", "CO", "CT", "DE", "CA", "FL")
+    [int]$DeadlineHours = 18
 )
 
 $ErrorActionPreference = "Continue"
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $root
+
+# Auto-detect and append Docker and Python directories to PATH
+$possibleToolPaths = @(
+    "$env:LOCALAPPDATA\Programs\DockerDesktop\resources\bin",
+    "C:\Program Files\Docker\Docker\resources\bin",
+    "C:\Python312", "C:\Python311", "C:\Python310",
+    "C:\Program Files\Python312", "C:\Program Files\Python311", "C:\Program Files\Python310",
+    "$env:LOCALAPPDATA\Programs\Python\Python312", "$env:LOCALAPPDATA\Programs\Python\Python311",
+    "C:\ProgramData\chocolatey\bin", "C:\tools\python312", "C:\tools\python"
+)
+foreach ($p in $possibleToolPaths) {
+    if ((Test-Path $p) -and ($env:PATH -notlike "*$p*")) {
+        $env:PATH = "$p;$env:PATH"
+    }
+}
 
 $outRoot = Join-Path $root "gmaps-output"
 $log = Join-Path $outRoot "overnight_pipeline.log"
@@ -43,10 +51,11 @@ $null = Register-ObjectEvent -InputObject ([System.Console]) -EventName CancelKe
     Write-Host "`nCtrl+C received - will stop after current state saves progress..." -ForegroundColor Yellow
 } -ErrorAction SilentlyContinue
 
+# Add scrape jobs here. Each needs queries\<QueryDir>\<ST>_*.txt files (see generate scripts / manual queries).
+# Booking / appointment verticals run via google-map-scraper Docker workers + Postgres (scrapper DB).
+# Add overnight batch datasets here only if you use overnight_pipeline.ps1 for them:
 $datasets = @(
-    @{ Name = "pharmacies";         Prefix = "pharmacies"; QueryDir = "queries\pharmacies";         OutSub = "" },
-    @{ Name = "police_stations";    Prefix = "police";     QueryDir = "queries\police_stations";    OutSub = "police_stations" },
-    @{ Name = "volunteer_centers";  Prefix = "volunteer";  QueryDir = "queries\volunteer_centers";  OutSub = "volunteer_centers" }
+    # @{ Name = "my_dataset"; Prefix = "my_dataset"; QueryDir = "queries\my_dataset"; OutSub = "my_dataset" }
 )
 
 $allStates = @(
@@ -75,7 +84,7 @@ function Get-BusyStates {
     $names = @(docker ps --format "{{.Names}}" 2>$null)
     $busy = @{}
     foreach ($n in $names) {
-        if ($n -match '^gmaps-([a-z]+)-([A-Z]{2})$') {
+        if ($n -match '^gmaps-([a-z0-9_]+)-([A-Z]{2})$') {
             $busy[$Matches[2]] = $true
         } elseif ($n -match '^gmaps-([A-Z]{2})$') {
             $busy[$Matches[1]] = $true
@@ -120,54 +129,12 @@ function Resolve-Paths([hashtable]$ds, [string]$state) {
     New-Item -ItemType Directory -Force -Path $outDir, $cleanDir | Out-Null
     $raw = Join-Path $outDir "$($ds.Prefix)-$state.csv"
     $clean = Join-Path $cleanDir "$($ds.Prefix)-$state-clean.csv"
-    # Legacy pharmacy path also checked
-    if ($ds.Name -eq "pharmacies") {
-        $legacy = Join-Path $outRoot "pharmacies-$state.csv"
-        if ((Test-Path $legacy) -and -not (Test-Path $raw)) { $raw = $legacy }
-        $legacyClean = Join-Path $outRoot "cleaned\pharmacies-$state-clean.csv"
-        if ((Test-Path $legacyClean) -and -not (Test-Path $clean)) { $clean = $legacyClean }
-        # Special historical filenames
-        if ($state -eq "AR") {
-            $ar = Join-Path $outRoot "pharmacies-arkansas-all-counties.csv"
-            if ((Test-Path $ar) -and ((Csv-RowCount $raw) -eq 0)) { $raw = $ar }
-        }
-        if ($state -eq "AL") {
-            $alCandidates = @(
-                Get-ChildItem (Join-Path $root "gmapsdata\*.csv") -ErrorAction SilentlyContinue
-            )
-            # Prefer largest AL-related csv in gmapsdata if no pharmacies-AL.csv
-            if ((Csv-RowCount $raw) -eq 0 -and $alCandidates) {
-                $best = $alCandidates | Sort-Object Length -Descending | Select-Object -First 1
-                if ($best) { $raw = $best.FullName }
-            }
-        }
-    }
     return @{ OutDir = $outDir; CleanDir = $cleanDir; Raw = $raw; Clean = $clean }
 }
 
 function Csv-RowCount([string]$path) {
     if (-not (Test-Path $path)) { return 0 }
     try { return @(Import-Csv $path -ErrorAction SilentlyContinue).Count } catch { return 0 }
-}
-
-function Should-SkipPharmacy([string]$state, [string]$rawPath, [string]$cleanPath) {
-    $rawN = Csv-RowCount $rawPath
-    $cleanN = Csv-RowCount $cleanPath
-    if ($PharmacySkipGood -contains $state) {
-        if ($rawN -gt 0 -or $cleanN -gt 0) { return $true }
-    }
-    # Force-redo list: skip only if already marked ok in DB after ZIP redo
-    $prog = Get-ProgressStatus "pharmacies" $state
-    $status = ($prog -split '\|')[0]
-    if ($status -eq "ok" -and $cleanN -gt 0) { return $true }
-    if (($PharmacyForceRedo -contains $state) -and ($status -ne "ok")) {
-        return $false
-    }
-    # Other states: skip if we already have a successful clean file from this pipeline
-    if ($status -eq "ok" -and $cleanN -gt 0) { return $true }
-    # Skip if raw exists from pending scrape and not in force list and status ok-ish
-    if ($status -eq "ok") { return $true }
-    return $false
 }
 
 function Show-LiveBoard([string]$dataset, [string]$state, [string]$container, [string]$rawPath) {
@@ -196,25 +163,7 @@ function Invoke-StateScrape([hashtable]$ds, [string]$state) {
         return $false
     }
 
-    # Pharmacy force-redo: backup thin CSV
-    if ($ds.Name -eq "pharmacies" -and ($PharmacyForceRedo -contains $state)) {
-        $prog = Get-ProgressStatus "pharmacies" $state
-        $st = ($prog -split '\|')[0]
-        if ($st -ne "ok" -and (Test-Path $paths.Raw)) {
-            $inc = Join-Path $outRoot "incomplete"
-            New-Item -ItemType Directory -Force -Path $inc | Out-Null
-            $bak = Join-Path $inc ("pharmacies-{0}-before-overnight-{1}.csv" -f $state, (Get-Date -Format "yyyyMMdd-HHmmss"))
-            Move-Item $paths.Raw $bak -Force -ErrorAction SilentlyContinue
-            Write-Log "Backed up thin $($paths.Raw) -> $bak"
-        }
-    }
-
-    $container = switch ($ds.Name) {
-        "pharmacies" { "gmaps-pharm-$state" }
-        "police_stations" { "gmaps-police-$state" }
-        "volunteer_centers" { "gmaps-vol-$state" }
-        default { "gmaps-$state" }
-    }
+    $container = "gmaps-$($ds.Prefix)-$state"
 
     docker rm -f $container 2>$null | Out-Null
     Set-Progress $ds.Name $state "running" 0 0
@@ -343,46 +292,6 @@ function Invoke-StateScrape([hashtable]$ds, [string]$state) {
     return $true
 }
 
-function Seed-ExistingPharmacyProgress {
-    Write-Log "Seeding pharmacy progress from existing CSVs..."
-    # Minimum raw rows to treat a force-redo state as already good enough
-    $minForce = @{
-        "AK" = 200; "CO" = 1500; "CT" = 900; "DE" = 200;
-        "CA" = 2000; "FL" = 2000; "GA" = 1500
-    }
-
-    foreach ($st in $allStates) {
-        $paths = Resolve-Paths $datasets[0] $st
-        $rawN = Csv-RowCount $paths.Raw
-        $cleanN = Csv-RowCount $paths.Clean
-        $prog = Get-ProgressStatus "pharmacies" $st
-        $status = ($prog -split '\|')[0]
-        if ($status -eq "ok") { continue }
-
-        if ($cleanN -eq 0 -and $rawN -gt 0) {
-            & python postprocess_places.py --dataset pharmacies $paths.Raw -o $paths.Clean 2>$null
-            $cleanN = Csv-RowCount $paths.Clean
-        }
-
-        $markOk = $false
-        if ($PharmacySkipGood -contains $st -and ($rawN -gt 0 -or $cleanN -gt 0)) {
-            $markOk = $true
-        } elseif ($PharmacyForceRedo -contains $st) {
-            $need = 999999
-            if ($minForce.ContainsKey($st)) { $need = [int]$minForce[$st] }
-            if ($rawN -ge $need -and $cleanN -gt 0) { $markOk = $true }
-        } elseif ($cleanN -gt 0) {
-            $markOk = $true
-        }
-
-        if ($markOk -and $cleanN -gt 0) {
-            Import-Clean "pharmacies" $st $paths.Clean | Out-Null
-            Set-Progress "pharmacies" $st "ok" $rawN $cleanN
-            Write-Log "SEED OK pharmacies/$st raw=$rawN clean=$cleanN"
-        }
-    }
-}
-
 function Wait-ForExistingScrapers {
     # Do NOT block all night. Kill stalled containers, wait briefly, then proceed.
     $maxWaitMin = 8
@@ -401,11 +310,15 @@ function Wait-ForExistingScrapers {
 
         foreach ($name in $busy) {
             $st = $null
-            if ($name -match 'gmaps-(?:pharm|police|vol)-([A-Z]{2})$') { $st = $Matches[1] }
+            if ($name -match 'gmaps-[a-z0-9_]+-([A-Z]{2})$') { $st = $Matches[1] }
             elseif ($name -match 'gmaps-([A-Z]{2})$') { $st = $Matches[1] }
             if (-not $st) { continue }
 
-            $csv = Join-Path $outRoot "pharmacies-$st.csv"
+            $csv = Get-ChildItem $outRoot -Recurse -Filter "*-$st.csv" -ErrorAction SilentlyContinue |
+                Where-Object { $_.Name -notmatch '-clean\.csv$' } |
+                Select-Object -First 1
+            if (-not $csv) { continue }
+            $csv = $csv.FullName
             if (-not (Test-Path $csv)) { continue }
             $ageMin = ((Get-Date) - (Get-Item $csv).LastWriteTime).TotalMinutes
             if ($ageMin -ge $stallMin) {
@@ -442,33 +355,14 @@ Write-Log "Deadline: $deadline  depth=$Depth  image=$image"
 Ensure-Docker
 Wait-ForExistingScrapers
 
-Write-Log "Init DB + generate query files for all datasets..."
+Write-Log "Init DB..."
 python db_store.py --db $db init
-python build_zip_overlays.py 2>$null | Out-Null
-# Pharmacies: keep-existing. Police/volunteer: rewrite expanded multi-phrase queries.
-python generate_dataset_queries.py --dataset pharmacies --keep-existing
-python generate_dataset_queries.py --dataset police_stations
-python generate_dataset_queries.py --dataset volunteer_centers
-if ($LASTEXITCODE -ne 0) {
-    Write-Log "ERROR generating queries"
-    exit 1
+if ($datasets.Count -eq 0) {
+    Write-Log 'No datasets in $datasets - edit overnight_pipeline.ps1 to add scrape jobs.'
+    Write-Log "=== OVERNIGHT PIPELINE FINISHED (nothing configured) ==="
+    exit 0
 }
 
-$schemaMarker = Join-Path $outRoot ".coverage_schema_v2"
-if ($ExpandCoverage -and -not (Test-Path $schemaMarker)) {
-    Write-Log "ExpandCoverage: reset police_stations + volunteer_centers for expanded queries"
-    python db_store.py --db $db reset-dataset --dataset police_stations
-    python db_store.py --db $db reset-dataset --dataset volunteer_centers
-    Set-Content -Path $schemaMarker -Value "v2 expanded $(Get-Date -Format o)"
-}
-
-# Also keep legacy pharmacy query folder in sync for compatibility
-if (Test-Path (Join-Path $root "usa_pharmacy_queries_by_state")) {
-    Write-Log "Refreshing legacy pharmacy queries (keep-existing)..."
-    python generate_usa_pharmacy_queries.py --keep-existing 2>$null | Out-Null
-}
-
-Seed-ExistingPharmacyProgress
 Show-LiveBoard "" "" "" ""
 
 foreach ($ds in $datasets) {
@@ -491,19 +385,6 @@ foreach ($ds in $datasets) {
             $attempts = [int]$parts[3]
 
             if ($status -eq "ok") { continue }
-
-            if ($ds.Name -eq "pharmacies") {
-                $paths = Resolve-Paths $ds $st
-                if (Should-SkipPharmacy $st $paths.Raw $paths.Clean) {
-                    $cn = Csv-RowCount $paths.Clean
-                    $rn = Csv-RowCount $paths.Raw
-                    if ($cn -gt 0) {
-                        Import-Clean "pharmacies" $st $paths.Clean | Out-Null
-                        Set-Progress "pharmacies" $st "ok" $rn $cn
-                    }
-                    continue
-                }
-            }
 
             if ($attempts -ge $MaxAttempts -and $status -eq "failed") {
                 Write-Log "GIVE UP $($ds.Name)/$st after $attempts attempts"

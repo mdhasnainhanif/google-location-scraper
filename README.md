@@ -1,6 +1,6 @@
 # Google Maps Scraper
 
-> **New developer on this fork?** Start with **[DEVELOPER.md](DEVELOPER.md)** — dependencies, Docker setup, USA pharmacy query generation, scrape scripts, and post-processing.  
+> **New developer on this fork?** Start with **[DEVELOPER.md](DEVELOPER.md)** and **[OVERNIGHT.md](OVERNIGHT.md)** — Docker setup, overnight pipeline, and post-processing.  
 > This file below is the upstream project README (CLI / Web UI / API).
 
 <p align="center">

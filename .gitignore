@@ -6,3 +6,23 @@ examples/examples-api/map-outputs
 examples/examples-api/**/__pycache__/
 examples/examples-api/**/*.py[cod]
 gmaps-output
+
+# Scraper runtime output (keep CSV/XLSX locally; do not commit logs/cache)
+output/**/scrape.worker*.log
+output/**/scrape.log
+output/**/wa_*.log
+output/**/wa_check_browser_profile/
+output/**/whatsapp_verify_cache.json
+output/**/*.lock
+output/construction_chicago_il/
+output/**/~$*
+
+# Large local datasets (keep on disk; do not push — GitHub 100MB limit)
+data/pharmacy/
+data/volunteer/
+data/police/
+data/all_datasets.db
+
+# Python bytecode
+**/__pycache__/
+**/*.py[cod]

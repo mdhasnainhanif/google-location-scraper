@@ -1,9 +1,5 @@
 @echo off
-REM Double-click this file OR run from cmd/PowerShell outside Cursor.
+REM Legacy pharmacy batch removed. Use RUN_OVERNIGHT.bat after configuring overnight_pipeline.ps1
 cd /d "%~dp0"
-echo Starting pending-state pharmacy scrape...
-echo Keep this window open until it finishes.
-echo.
-powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scrape_pending_states.ps1"
-echo.
+echo Configure datasets in overnight_pipeline.ps1, then run RUN_OVERNIGHT.bat
 pause

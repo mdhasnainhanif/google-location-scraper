@@ -1,0 +1,818 @@
+[
+  {
+    "name": "Adams",
+    "full_name": "Adams County",
+    "fips": "17001",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Alexander",
+    "full_name": "Alexander County",
+    "fips": "17003",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Bond",
+    "full_name": "Bond County",
+    "fips": "17005",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Boone",
+    "full_name": "Boone County",
+    "fips": "17007",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Brown",
+    "full_name": "Brown County",
+    "fips": "17009",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Bureau",
+    "full_name": "Bureau County",
+    "fips": "17011",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Calhoun",
+    "full_name": "Calhoun County",
+    "fips": "17013",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Carroll",
+    "full_name": "Carroll County",
+    "fips": "17015",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Cass",
+    "full_name": "Cass County",
+    "fips": "17017",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Champaign",
+    "full_name": "Champaign County",
+    "fips": "17019",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Christian",
+    "full_name": "Christian County",
+    "fips": "17021",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Clark",
+    "full_name": "Clark County",
+    "fips": "17023",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Clay",
+    "full_name": "Clay County",
+    "fips": "17025",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Clinton",
+    "full_name": "Clinton County",
+    "fips": "17027",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Coles",
+    "full_name": "Coles County",
+    "fips": "17029",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Cook",
+    "full_name": "Cook County",
+    "fips": "17031",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Crawford",
+    "full_name": "Crawford County",
+    "fips": "17033",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Cumberland",
+    "full_name": "Cumberland County",
+    "fips": "17035",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "De Witt",
+    "full_name": "De Witt County",
+    "fips": "17039",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "DeKalb",
+    "full_name": "DeKalb County",
+    "fips": "17037",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Douglas",
+    "full_name": "Douglas County",
+    "fips": "17041",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "DuPage",
+    "full_name": "DuPage County",
+    "fips": "17043",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Edgar",
+    "full_name": "Edgar County",
+    "fips": "17045",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Edwards",
+    "full_name": "Edwards County",
+    "fips": "17047",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Effingham",
+    "full_name": "Effingham County",
+    "fips": "17049",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Fayette",
+    "full_name": "Fayette County",
+    "fips": "17051",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Ford",
+    "full_name": "Ford County",
+    "fips": "17053",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Franklin",
+    "full_name": "Franklin County",
+    "fips": "17055",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Fulton",
+    "full_name": "Fulton County",
+    "fips": "17057",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Gallatin",
+    "full_name": "Gallatin County",
+    "fips": "17059",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Greene",
+    "full_name": "Greene County",
+    "fips": "17061",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Grundy",
+    "full_name": "Grundy County",
+    "fips": "17063",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Hamilton",
+    "full_name": "Hamilton County",
+    "fips": "17065",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Hancock",
+    "full_name": "Hancock County",
+    "fips": "17067",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Hardin",
+    "full_name": "Hardin County",
+    "fips": "17069",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Henderson",
+    "full_name": "Henderson County",
+    "fips": "17071",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Henry",
+    "full_name": "Henry County",
+    "fips": "17073",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Iroquois",
+    "full_name": "Iroquois County",
+    "fips": "17075",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Jackson",
+    "full_name": "Jackson County",
+    "fips": "17077",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Jasper",
+    "full_name": "Jasper County",
+    "fips": "17079",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Jefferson",
+    "full_name": "Jefferson County",
+    "fips": "17081",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Jersey",
+    "full_name": "Jersey County",
+    "fips": "17083",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Jo Daviess",
+    "full_name": "Jo Daviess County",
+    "fips": "17085",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Johnson",
+    "full_name": "Johnson County",
+    "fips": "17087",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Kane",
+    "full_name": "Kane County",
+    "fips": "17089",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Kankakee",
+    "full_name": "Kankakee County",
+    "fips": "17091",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Kendall",
+    "full_name": "Kendall County",
+    "fips": "17093",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Knox",
+    "full_name": "Knox County",
+    "fips": "17095",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "LaSalle",
+    "full_name": "LaSalle County",
+    "fips": "17099",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Lake",
+    "full_name": "Lake County",
+    "fips": "17097",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Lawrence",
+    "full_name": "Lawrence County",
+    "fips": "17101",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Lee",
+    "full_name": "Lee County",
+    "fips": "17103",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Livingston",
+    "full_name": "Livingston County",
+    "fips": "17105",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Logan",
+    "full_name": "Logan County",
+    "fips": "17107",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Macon",
+    "full_name": "Macon County",
+    "fips": "17115",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Macoupin",
+    "full_name": "Macoupin County",
+    "fips": "17117",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Madison",
+    "full_name": "Madison County",
+    "fips": "17119",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Marion",
+    "full_name": "Marion County",
+    "fips": "17121",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Marshall",
+    "full_name": "Marshall County",
+    "fips": "17123",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Mason",
+    "full_name": "Mason County",
+    "fips": "17125",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Massac",
+    "full_name": "Massac County",
+    "fips": "17127",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "McDonough",
+    "full_name": "McDonough County",
+    "fips": "17109",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "McHenry",
+    "full_name": "McHenry County",
+    "fips": "17111",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "McLean",
+    "full_name": "McLean County",
+    "fips": "17113",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Menard",
+    "full_name": "Menard County",
+    "fips": "17129",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Mercer",
+    "full_name": "Mercer County",
+    "fips": "17131",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Monroe",
+    "full_name": "Monroe County",
+    "fips": "17133",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Montgomery",
+    "full_name": "Montgomery County",
+    "fips": "17135",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Morgan",
+    "full_name": "Morgan County",
+    "fips": "17137",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Moultrie",
+    "full_name": "Moultrie County",
+    "fips": "17139",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Ogle",
+    "full_name": "Ogle County",
+    "fips": "17141",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Peoria",
+    "full_name": "Peoria County",
+    "fips": "17143",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Perry",
+    "full_name": "Perry County",
+    "fips": "17145",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Piatt",
+    "full_name": "Piatt County",
+    "fips": "17147",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Pike",
+    "full_name": "Pike County",
+    "fips": "17149",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Pope",
+    "full_name": "Pope County",
+    "fips": "17151",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Pulaski",
+    "full_name": "Pulaski County",
+    "fips": "17153",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Putnam",
+    "full_name": "Putnam County",
+    "fips": "17155",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Randolph",
+    "full_name": "Randolph County",
+    "fips": "17157",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Richland",
+    "full_name": "Richland County",
+    "fips": "17159",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Rock Island",
+    "full_name": "Rock Island County",
+    "fips": "17161",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Saline",
+    "full_name": "Saline County",
+    "fips": "17165",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Sangamon",
+    "full_name": "Sangamon County",
+    "fips": "17167",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Schuyler",
+    "full_name": "Schuyler County",
+    "fips": "17169",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Scott",
+    "full_name": "Scott County",
+    "fips": "17171",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Shelby",
+    "full_name": "Shelby County",
+    "fips": "17173",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "St. Clair",
+    "full_name": "St. Clair County",
+    "fips": "17163",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Stark",
+    "full_name": "Stark County",
+    "fips": "17175",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Stephenson",
+    "full_name": "Stephenson County",
+    "fips": "17177",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Tazewell",
+    "full_name": "Tazewell County",
+    "fips": "17179",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Union",
+    "full_name": "Union County",
+    "fips": "17181",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Vermilion",
+    "full_name": "Vermilion County",
+    "fips": "17183",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Wabash",
+    "full_name": "Wabash County",
+    "fips": "17185",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Warren",
+    "full_name": "Warren County",
+    "fips": "17187",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Washington",
+    "full_name": "Washington County",
+    "fips": "17189",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Wayne",
+    "full_name": "Wayne County",
+    "fips": "17191",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "White",
+    "full_name": "White County",
+    "fips": "17193",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Whiteside",
+    "full_name": "Whiteside County",
+    "fips": "17195",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Will",
+    "full_name": "Will County",
+    "fips": "17197",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Williamson",
+    "full_name": "Williamson County",
+    "fips": "17199",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Winnebago",
+    "full_name": "Winnebago County",
+    "fips": "17201",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  },
+  {
+    "name": "Woodford",
+    "full_name": "Woodford County",
+    "fips": "17203",
+    "state": "Illinois",
+    "state_abbr": "IL",
+    "population": 0
+  }
+]

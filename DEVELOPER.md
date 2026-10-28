@@ -2,11 +2,11 @@
 
 Guide for developers joining this fork of [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper).
 
-This repo adds a **USA pharmacies** pipeline on top of the upstream Google Maps scraper: generate county/ZIP queries, scrape with Docker, then clean and dedupe CSVs.
+This fork adds an **overnight batch pipeline** on top of the upstream Google Maps scraper: Docker per-state runs, SQLite checkpoints, and CSV dedupe.
 
 | You want… | Go here |
 |-----------|---------|
-| Set up and run pharmacy scrapes | This file |
+| Configure and run overnight scrapes | [OVERNIGHT.md](OVERNIGHT.md) + this file |
 | Upstream CLI / Web UI / REST API | [README.md](README.md) |
 | Go coding conventions | [AGENTS.md](AGENTS.md) |
 | SaaS / multi-user platform | [docs/saas.md](docs/saas.md) |
@@ -15,7 +15,7 @@ This repo adds a **USA pharmacies** pipeline on top of the upstream Google Maps 
 
 ## Dependencies
 
-### Runtime (required for pharmacy scrapes)
+### Runtime (required for batch scrapes)
 
 | Dependency | Version | Why |
 |------------|---------|-----|
@@ -24,8 +24,8 @@ This repo adds a **USA pharmacies** pipeline on top of the upstream Google Maps 
 | **PowerShell** | 5.1+ (Windows) | Scrape orchestration scripts |
 | **Disk space** | Several GB free | Docker image + CSV outputs |
 
-Pharmacy Python scripts use the **standard library only** (`csv`, `pathlib`, `argparse`, …).  
-There is **no** `requirements.txt` and **no** `pip install` step.
+Pipeline helper scripts use the **standard library only** (`csv`, `pathlib`, `argparse`, …).  
+There is **no** `requirements.txt` and **no** `pip install` step for those scripts.
 
 ### Dev dependencies (only if you change Go code)
 
@@ -78,29 +78,22 @@ First build can take several minutes (downloads Chromium and system deps).
 
 ---
 
-## Project layout (pharmacy workflow)
+## Project layout (batch workflow)
 
 ```text
 google-maps-scraper/
-├── generate_usa_pharmacy_queries.py   # Build per-state query files
-├── build_zip_overlays.py              # Dense-metro ZIP query overlays
-├── postprocess_pharmacies.py          # Filter + Place ID dedupe
-├── scrape_pending_states.ps1          # Scrape all pending states
-├── scrape_one_state.ps1               # Scrape one state
-├── scrape_force_states.ps1            # Force re-scrape (backup old CSV)
-├── RUN_SCRAPE_LOCAL.bat               # Windows double-click launcher
-├── data/
-│   ├── state_and_county_fips_master.csv
-│   ├── zip_county_geo.csv
-│   └── zip_overlays/                  # {ST}_zips.txt, exclude lists
-├── usa_pharmacy_queries_by_state/     # PENDING query files
-├── usa_pharmacy_queries_done/         # DONE (skipped by default)
-├── usa_pharmacy_counts_by_state.csv
+├── overnight_pipeline.ps1             # Main unattended runner
+├── postprocess_places.py              # Place ID dedupe
+├── db_store.py                        # SQLite progress + imports
+├── RUN_OVERNIGHT.bat                  # Windows launcher
+├── queries/                           # Per-dataset {ST}_*.txt query lists
 └── gmaps-output/
-    ├── pharmacies-XX.csv              # Raw scrape
-    ├── cleaned/pharmacies-XX-clean.csv
-    └── incomplete/                    # Backups before force redo
+    ├── datasets.db
+    ├── pipeline_checkpoint.json
+    └── overnight_pipeline.log
 ```
+
+See [OVERNIGHT.md](OVERNIGHT.md) for configuring `$datasets` in `overnight_pipeline.ps1`.
 
 ---
 
@@ -131,30 +124,9 @@ python --version
 docker build -t google-maps-scraper:local .
 ```
 
-### 4. (Optional) Generate / refresh query files
+### 4. Configure datasets
 
-If query folders are already present and up to date, you can skip this.
-
-```bash
-# Dense-county ZIP overlays (needs data/zip_county_geo.csv)
-python build_zip_overlays.py
-
-# Per-state pharmacy + drug store queries
-python generate_usa_pharmacy_queries.py
-
-# Safe regenerate while a scrape is already running
-python generate_usa_pharmacy_queries.py --keep-existing
-
-# Only specific states
-python generate_usa_pharmacy_queries.py --only AK,CO,CT --keep-existing
-```
-
-Each location becomes two queries:
-
-- `pharmacies in …`
-- `drug store in …`
-
-States listed in `SKIP_STATES` inside `generate_usa_pharmacy_queries.py` are written to `usa_pharmacy_queries_done/` (skipped by the pending scraper).
+Add entries to `$datasets` in `overnight_pipeline.ps1` and create matching query files under `queries/<QueryDir>/`.
 
 ### 5. (Optional) Web UI
 
@@ -171,61 +143,23 @@ Open http://localhost:8080
 
 ## Run scrapes
 
-Prefer a **local PowerShell / Terminal** window for long runs (not Cursor), so the IDE stays free. Keep Docker Desktop running.
-
-### A) All pending states (sequential)
-
-**Windows**
+Prefer a **local PowerShell / Terminal** for long runs. Keep Docker Desktop running.
 
 ```powershell
-.\scrape_pending_states.ps1
+.\overnight_pipeline.ps1 -DeadlineHours 72 -Concurrency 4
 ```
 
-Or double-click `RUN_SCRAPE_LOCAL.bat`.
-
-Defaults: depth `20`, concurrency `2`, inactivity `15m`.  
-Skips states that already have a non-empty `gmaps-output\pharmacies-XX.csv`.
-
-### B) One state
-
-```powershell
-.\scrape_one_state.ps1 -State GA
-.\scrape_one_state.ps1 -State CA -Force
-```
-
-### C) Force re-scrape (thin / outdated CSVs)
-
-Backs up the old CSV under `gmaps-output\incomplete\`, then scrapes again:
-
-```powershell
-.\scrape_force_states.ps1 -States AK,CO,CT,DE
-.\scrape_force_states.ps1 -States "FL,CA"
-```
-
-### D) Manual Docker one-liner
-
-```powershell
-docker run --rm --name gmaps-XX `
-  -v "${PWD}\usa_pharmacy_queries_by_state\XX_StateName.txt:/queries.txt:ro" `
-  -v "${PWD}\gmaps-output:/out" `
-  google-maps-scraper:local `
-  -input /queries.txt `
-  -results /out/pharmacies-XX.csv `
-  -depth 20 -c 2 -exit-on-inactivity 15m
-```
+Or double-click `RUN_OVERNIGHT.bat`.
 
 ---
 
 ## Post-process (clean CSVs)
 
 ```powershell
-python postprocess_pharmacies.py "gmaps-output\pharmacies-AZ.csv"
-python postprocess_pharmacies.py "gmaps-output\pharmacies-AZ.csv" -o "gmaps-output\cleaned\pharmacies-AZ-clean.csv"
-python postprocess_pharmacies.py "gmaps-output\pharmacies-*.csv" --outdir "gmaps-output\cleaned"
+python postprocess_places.py --dataset my_dataset "gmaps-output\my_dataset\my_dataset-TX.csv"
 ```
 
-Keeps pharmacy-like categories and **dedupes by `place_id`**.  
-Pending / force scripts usually call this automatically after each state.
+**Dedupes by `place_id`** (no category filtering). The overnight pipeline runs this after each state.
 
 ---
 
@@ -233,17 +167,16 @@ Pending / force scripts usually call this automatically after each state.
 
 | Path | Contents |
 |------|----------|
-| `gmaps-output/pharmacies-XX.csv` | Raw Maps scrape |
-| `gmaps-output/cleaned/pharmacies-XX-clean.csv` | Filtered + deduped |
-| `gmaps-output/scrape-pending-states.log` | Pending scrape log |
-| `gmaps-output/scrape-force-states.log` | Force scrape log |
-| `gmaps-output/incomplete/` | Old CSVs before force redo |
+| `gmaps-output/{prefix}-XX.csv` | Raw Maps scrape |
+| `gmaps-output/.../cleaned/{prefix}-XX-clean.csv` | Deduped |
+| `gmaps-output/overnight_pipeline.log` | Pipeline log |
+| `gmaps-output/datasets.db` | Places + progress |
 
 ---
 
 ## Develop the Go scraper
 
-Only needed if you change scraper source code (not required for pharmacy CSV runs).
+Only needed if you change scraper source code (not required for CSV batch runs).
 
 ```bash
 go mod download
@@ -269,29 +202,12 @@ See [AGENTS.md](AGENTS.md) for style rules.
 
 ---
 
-## Coverage guidance
-
-| Situation | Action |
-|-----------|--------|
-| New machine / first run | Build image → generate queries → `scrape_pending_states.ps1` |
-| State looks too thin | Ensure ZIP overlay exists → regenerate → `scrape_force_states.ps1 -States XX` |
-| Dense state (CA, TX, FL, NY, …) | ZIP overlays from `build_zip_overlays.py` |
-| Arizona | Uses curated `data/zip_overlays/AZ_full_queries.txt` — do not overwrite lightly |
-| Mark state as done | Add abbr to `SKIP_STATES` in `generate_usa_pharmacy_queries.py`, then regenerate |
-
-**Why ZIP overlays?** Google Maps often caps results around ~120 per county search. Dense metros need ZIP-level queries for full coverage.
-
----
-
 ## Check progress
 
 ```powershell
 docker ps
-Get-Content gmaps-output\scrape-pending-states.log -Tail 20
-Get-Content gmaps-output\scrape-force-states.log -Tail 20
-
-# Approximate row count (minus header)
-(Get-Content gmaps-output\pharmacies-GA.csv | Measure-Object -Line).Lines - 1
+python db_store.py status
+Get-Content gmaps-output\overnight_pipeline.log -Tail 30
 ```
 
 ---
@@ -302,11 +218,8 @@ Get-Content gmaps-output\scrape-force-states.log -Tail 20
 |---------|-----|
 | `Docker is not running` | Start Docker Desktop and wait until ready |
 | Playwright / browser errors with Hub image | Use **`google-maps-scraper:local`** only |
-| State skipped (“already has N rows”) | `.\scrape_one_state.ps1 -State XX -Force` or `scrape_force_states.ps1` |
-| Low row counts on dense states | Rebuild ZIP overlays + force re-scrape |
-| Regenerating queries mid-scrape | Use `--keep-existing` so folders are not wiped |
+| Pipeline exits immediately | Add entries to `$datasets` in `overnight_pipeline.ps1` |
 | Two heavy scrapes at once | Let one finish; avoid many parallel `gmaps-*` containers |
-| Force script arg parsing | Use `-States "AK,CO,CT"` (quoted) if needed |
 
 ---
 
@@ -315,10 +228,9 @@ Get-Content gmaps-output\scrape-force-states.log -Tail 20
 1. [ ] Install Docker Desktop + Python 3.10+
 2. [ ] Clone repo and `cd` into it
 3. [ ] `docker build -t google-maps-scraper:local .`
-4. [ ] `python build_zip_overlays.py` (if overlays missing / outdated)
-5. [ ] `python generate_usa_pharmacy_queries.py` (if query files missing)
-6. [ ] `.\scrape_pending_states.ps1` (or force specific states)
-7. [ ] Check `gmaps-output\` and `gmaps-output\cleaned\`
+4. [ ] Configure `$datasets` + query files (see [OVERNIGHT.md](OVERNIGHT.md))
+5. [ ] `.\overnight_pipeline.ps1` or `RUN_OVERNIGHT.bat`
+6. [ ] `python db_store.py status` and check `gmaps-output\`
 
 ---
 

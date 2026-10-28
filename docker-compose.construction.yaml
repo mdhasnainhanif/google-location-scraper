@@ -1,0 +1,42 @@
+# Construction Business in US — county lead scraper (isolated from overnight Go image & google-map-scr workers).
+#
+# 6 parallel workers:
+#   docker compose -f docker-compose.construction.yaml up -d construction-leads-0 construction-leads-1 construction-leads-2 construction-leads-3 construction-leads-4 construction-leads-5
+
+x-construction-base: &construction-base
+  build:
+    context: .
+    dockerfile: construction_business_us/Dockerfile
+  image: construction-business-us:local
+  shm_size: "2gb"
+  init: true
+  volumes:
+    - ./output/construction_business_us:/app/output/construction_business_us
+    - ./construction_business_us/config.yaml:/app/construction_business_us/config.yaml:ro
+    - ./construction_business_us/data:/app/construction_business_us/data:ro
+  restart: unless-stopped
+
+services:
+  construction-leads:
+    <<: *construction-base
+    command: ["--workers", "1"]
+
+  construction-leads-0:
+    <<: *construction-base
+    command: ["--worker-id", "0", "--workers", "6"]
+  construction-leads-1:
+    <<: *construction-base
+    command: ["--worker-id", "1", "--workers", "6"]
+  construction-leads-2:
+    <<: *construction-base
+    command: ["--worker-id", "2", "--workers", "6"]
+  construction-leads-3:
+    <<: *construction-base
+    command: ["--worker-id", "3", "--workers", "6"]
+  construction-leads-4:
+    <<: *construction-base
+    command: ["--worker-id", "4", "--workers", "6"]
+  construction-leads-5:
+    <<: *construction-base
+    command: ["--worker-id", "5", "--workers", "6"]
+
